@@ -6,6 +6,13 @@
 
 名前は MIT で始まりますが、オープンソースではありません。
 
+これは、冗談のかたちをした抗議です。<br>
+会社も国も、線を引いて誰かを締め出しています。同じことをライセンスでやると、こうなります。
+
+とくに、[半導体や AI の規制のニュース](MOTIVATION.md)、[Anthropic の利用制限](https://www.anthropic.com/news/expanding-safeguards-ai-research)、[MIT + NO CLAUDE License](https://github.com/the-shop/mitnc) にインスパイアされました。
+
+*A protest in the form of a joke. Companies and countries keep drawing lines to shut people out. This is what it looks like when a license does the same. Inspired by the news on chip and AI restrictions, Anthropic's usage limits, and the MIT + NO CLAUDE License.*
+
 特定の国の人や文化を批判するものではありません。国籍や民族、宗教を理由に人を断ることもありません。
 
 別名は **Clopen License**（開いていて、同時に閉じている）。語呂とノリで作りました。見ていたニュースは [MOTIVATION.md](MOTIVATION.md) にあります。
