@@ -35,7 +35,7 @@
 
 ## 何を断るか / What it refuses
 
-版は 1.9 です。断る相手は、AI 企業、政府や支配政党と制裁対象の組織、テロ組織、そのクローラーの4つです。別々の理由で並べたもので、同じ一覧にあることに意味はありません。詳しい判定は[判定表と38事例](CONTROL-EXAMPLES.md)と[迂回経路の判定例](REVIEW-INDIRECT-USE.md)にあります。
+版は 1.9 です。断る相手は、AI 企業、政府や支配政党と制裁対象の組織、テロ組織、そのクローラーの4つです。別々の理由で並べたもので、同じ一覧にあることに意味はありません。使えるかどうかは、[判定の順番](CONTROL-EXAMPLES.md#判定の順番)を上から見ると、ALLOW、DENY、UNRESOLVED のどれかに決まります。詳しくは[判定表と38事例](CONTROL-EXAMPLES.md)と[迂回経路の判定例](REVIEW-INDIRECT-USE.md)にあります。
 
 ### License 1.9
 
@@ -97,7 +97,8 @@ A sole proprietorship is treated as an organization with one member. A principal
 or qualifying control covers its business activities without requiring a list
 entry. An intermediary mandate covers that assignment. Nationality or
 residence alone never suffices, nor does political opinion or ordinary party
-membership. See the [38 worked examples](CONTROL-EXAMPLES.md) (in Japanese).
+membership. See the [decision order](CONTROL-EXAMPLES.md#decision-order), which gives ALLOW,
+DENY or UNRESOLVED, and the [38 worked examples](CONTROL-EXAMPLES.md) (in Japanese).
 
 This repository keeps only the current version of each license. Rights already granted under earlier versions remain unaffected.
 

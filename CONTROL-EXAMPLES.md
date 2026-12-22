@@ -4,6 +4,53 @@
 
 [再委託・遠隔処理・事業名義の補足事例](REVIEW-INDIRECT-USE.md)も参照してください。
 
+## 判定の順番
+
+[English](#decision-order)
+
+1つの利用について、「だれが、だれの支配や指示の下で、何を、どのサービスで、何のために、いつ行うか」を決め、上から順に見ます。**最初に当てはまった行が答え**です。
+
+| 順番 | 確認すること | 答え | 根拠 |
+|---|---|---|---|
+| 1 | 自分の作品に付けるために、ライセンスの文面を写す、変える、使う | **ALLOW** | 第3条 |
+| 2 | 除外モデルのために学習や評価をする。同じ強さの制限や表示を付けずに配る。抜け道を作る | **DENY** | 第3条、第5.2条、第5.4条、第5.5条 |
+| 3 | Google、xAI、Microsoft、Meta による普通の検索やプレビュー、または許諾を受けた人がそのブラウザや保管サービスを使うことで、AI利用が生じない | **ALLOW** | 第4.4条 |
+| 4 | 使う人が除外対象者か、その立場で動いている | **DENY** | 第1条、第2条、第4.1条 |
+| 5 | 除外対象者に渡す。保持や AI利用を認める条件で、除外サービスに入力する。知りながら使わせる | **DENY** | 第5.1条、第5.3条、第5.6条 |
+| 6 | 2〜5に当たるかどうかを決める事実が足りない | **UNRESOLVED** | 第1条 |
+| 7 | どれにも当たらない | **ALLOW** | 第3条 |
+
+- 普通にネットで公開するだけなら、5の「渡す」には当たりません（第5.1条）。
+- 読む、要約する、翻訳する、検索するだけなら「AI利用」ではありません（第1条）。除外サービスに入力するときは、5も確認します。
+- UNRESOLVED は「違反」でも「安全」でもありません。不明というだけでは除外しません。事実がわかったら、1からやり直します。
+- これは条文を読むための手順で、条文が優先します。
+
+| 例 | 順番 | 答え |
+|---|---|---|
+| 自分のパソコンで動かした Qwen に、資料を要約させる | 7 | ALLOW |
+| 資料で Qwen を追加学習する | 2 | DENY |
+| 入力を学習に使う条件の Kimi に、資料を貼る | 5 | DENY |
+| 除外サービスに資料を貼りたいが、入力の扱いがわからない | 6 | UNRESOLVED |
+| GitHub に資料を置く（事例36） | 3 | ALLOW |
+| Microsoft が資料で Copilot を学習させる（事例37） | 2 | DENY |
+| 所有者がわからない会社が使い、ほかに該当する事実がない | 6 | UNRESOLVED |
+
+### Decision order
+
+Fix who acts, under whose control or direction, what they do, with which service, for what purpose and when. Read from the top. **The first row that fits is the answer.**
+
+| Step | Question | Answer | Basis |
+|---|---|---|---|
+| 1 | Copying, changing or using the license text for your own work | **ALLOW** | Section 3 |
+| 2 | Training or evaluating for an Excluded Model, redistributing without equally protective restrictions or the notice, or building a way around the license | **DENY** | Sections 3, 5.2, 5.4, 5.5 |
+| 3 | Ordinary search or previews by Google, xAI, Microsoft or Meta, or a licensee's use of their browser or storage, with no AI Use | **ALLOW** | Section 4.4 |
+| 4 | The user is an Excluded Entity or acts for one | **DENY** | Sections 1, 2, 4.1 |
+| 5 | Transferring the work to an Excluded Entity, sending it to an Excluded Service under terms that allow retention or AI Use, or knowingly enabling an Excluded Entity | **DENY** | Sections 5.1, 5.3, 5.6 |
+| 6 | Facts needed to decide steps 2 to 5 are missing | **UNRESOLVED** | Section 1 |
+| 7 | None of the above | **ALLOW** | Section 3 |
+
+UNRESOLVED means neither a violation nor a clearance: uncertainty alone excludes no one. The license text prevails over this table.
+
 ## 最初に確認すること
 
 - **起点**　Anthropic、別表Aの指定開発元、Restricted Organization の各類型を確認します。一般企業について同定義(b)を使うには、対象国との所定の関係と指定リスト掲載の両方が必要です。政府機関等の(a)、大学等の(c)、個別指定や支配関係は別に判定します。
