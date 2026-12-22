@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お断りライセンス選び</title>
+<meta name="claude:search" content="締め出したい相手の札を選ぶと、その除外だけを入れたソースアベイラブル・ライセンスの英文と robots.txt を作るページ。立入禁止の標識のような赤と白の札が並ぶ。ライセンス生成ツール、license picker、license generator。">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15181c);--ink:light-dark(#14171a,#f3f4f5);--soft:light-dark(#5a6068,#a9b0b8);--line:light-dark(#c9ced4,#454c55);--red:light-dark(#c4122f,#d9253f);--wall:light-dark(#1f4e9e,#173a78);--paper:light-dark(#f3f5f8,#1f242a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,4vw,40px) max(16px,5vw)}.in{max-width:1180px;margin:auto}
+h1,h2{line-height:1.2;margin:0;font-weight:900}h2{font-size:20px}p{margin:0}
+button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid #ffd400;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+</head><body>
+<style>
+#wall{background:var(--wall);color:#fff}
+#wall h1{font-size:clamp(30px,6vw,46px)}#wall .lead{margin:8px 0 18px;max-width:40em}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.row button{min-height:44px;padding:0 16px;border:2px solid #fff;border-radius:99px;background:none;color:#fff;font-weight:700;cursor:pointer}
+.row button:hover{background:#fff;color:#173a78}
+fieldset{border:0;margin:0 0 18px;padding:0}legend{padding:0 0 8px;font-weight:700}
+.plates{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,158px),1fr));gap:10px}
+.plates label{position:relative;display:block;min-height:84px;padding:12px 44px 10px 12px;border-radius:8px;border:2px solid #fff8;color:#fff;cursor:pointer;line-height:1.35}
+.plates input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.plates b{display:block;font-size:16px}.plates small{font-size:13px;opacity:.85}
+.plates i{position:absolute;right:10px;top:12px;width:26px;height:26px;border-radius:50%;border:3px solid #fff8}
+.plates label:has(:checked){background:#fff;border-color:#fff;color:#14171a;box-shadow:0 3px 0 #0005}
+.plates label:has(:checked) i{border-color:#c4122f;background:linear-gradient(45deg,#0000 43%,#c4122f 43% 57%,#0000 57%)}
+.plates label:has(:focus-visible){outline:3px solid #ffd400;outline-offset:2px}
+@media(max-width:420px){.plates{grid-template-columns:1fr 1fr}.plates label{padding-right:38px}.plates i{right:8px}}
+</style>
+<section id="wall" class="band"><div class="in">
+<h1>誰をお断りしますか</h1>
+<p class="lead">締め出したい相手の札を押してください。選んだ除外だけを入れたライセンスを作ります。</p>
+<div class="row" id="presets"></div>
+<fieldset><legend>AIを作る会社</legend><div class="plates" id="ai"></div></fieldset>
+<fieldset><legend>特定の組織だけ</legend><div class="plates" id="org"></div></fieldset>
+<fieldset style="margin:0"><legend>国や地域をまるごと（そこにある政府、会社、大学など全部）</legend><div class="plates" id="region"></div></fieldset>
+<p style="margin-top:14px">どれを選んでも、個人を国籍や住んでいる場所で断ることはありません。</p>
+</div></section>
+<style>
+#say{background:var(--red);color:#fff}#say.band{padding-block:20px}
+#name{font-size:clamp(24px,5vw,40px);font-weight:900;line-height:1.2;overflow-wrap:anywhere}#name span{display:inline-block;margin-right:.3em}#sayText{margin-top:8px;font-weight:700}#say.open{background:#1c7a4a}
+#make .top{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:12px;max-width:520px;margin-bottom:20px}
+#make .top label{font-weight:700;font-size:14px}
+#make .top input{display:block;width:100%;height:46px;margin-top:4px;padding:0 12px;font-size:16px;border:2px solid var(--line);border-radius:8px;background:var(--bg)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.bar button{min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--line);background:none;font-weight:700;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar #copy{margin-left:auto;background:var(--red);border-color:var(--red);color:#fff}
+pre{margin:0;max-height:60vh;overflow:auto;padding:16px;background:var(--paper);border-radius:8px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;user-select:text}
+#err{color:var(--red);font-weight:700;white-space:pre-line}#hint{color:var(--soft);font-size:14px;margin-top:10px}
+#next{background:var(--paper)}#next ol{margin:10px 0 0;padding-left:1.4em;max-width:44em}#next li{margin-bottom:8px}
+</style>
+<section id="say" class="band" aria-live="polite"><div class="in"><p id="name"></p><p id="sayText"></p></div></section>
+<section id="make" class="band"><div class="in">
+<div class="top"><label>著作権者名<input id="holder" autocomplete="name" placeholder="あなたの名前" maxlength="100"></label><label>年<input id="year" inputmode="numeric" maxlength="4"></label></div>
+<div class="bar"><button id="tabL" aria-pressed="true">LICENSE</button><button id="tabR" aria-pressed="false">robots.txt</button><button id="copy">コピー</button></div>
+<p id="err" role="alert"></p><pre id="out" tabindex="0"></pre><p id="hint"></p>
+</div></section>
+<section id="next" class="band"><div class="in"><h2>使い方</h2><ol>
+<li>LICENSE をコピーし、自分のリポジトリの一番上に「LICENSE」という名前で置きます。</li>
+<li>robots.txt は、自分のサイトの一番上に置きます。GitHub の上では効きません。</li>
+<li>他人が書いた部分には使えません。自分が権利を持つものだけに付けてください。</li>
+<li>前に別の条件で配ったものは、後から取り消せません。</li></ol>
+<p style="margin-top:12px"><strong>このライセンスが実際に機能するかは不明です。</strong>法的な有効性は未検証で、弁護士の確認も受けていません。大事なものに使う前に、専門家に相談してください。</p></div></section>
+<script type="module">
+{
+/*PICK*/
+const LICENSE = /*LICENSE*/;
+const ROBOTS = /*ROBOTS*/;
+const $ = id => document.getElementById(id);
+const group = g => ITEMS.filter(i => i.group === g).map(i => i.id);
+const PRESETS = [['本体と同じ', ROOT_IDS], ['AI企業だけ', group('ai')], ['地域だけ全部', group('region')], ['全員お断り', IDS], ['誰も断らない', []]];
+let tab = 'L', state = {pick: ['openai', 'google'], holder: '', year: String(new Date().getFullYear())};
+
+for (const g of ['ai', 'org', 'region']) $(g).innerHTML = ITEMS.filter(i => i.group === g).map(i =>
+  `<label><input type="checkbox" id="p-${i.id}"><b>${i.ja}</b><small>${i.sub}</small><i></i></label>`).join('');
+$('presets').innerHTML = PRESETS.map(([n], k) => `<button id="preset${k}">${n}</button>`).join('');
+
+function draw() {
+  for (const id of IDS) $('p-' + id).checked = state.pick.includes(id);
+  if ($('holder').value !== state.holder) $('holder').value = state.holder;
+  if ($('year').value !== state.year) $('year').value = state.year;
+  const n = state.pick.length;
+  $('say').className = 'band' + (n ? '' : ' open');
+  $('sayText').textContent = n === IDS.length ? '全員お断りです。それでも名前は MIT から始まります。'
+    : n ? `${n}件をお断り中。見た目は MIT ですが、「+」が付いた時点でオープンソースではありません。`
+    : '「+」が消えました。これだけが本物のオープンソースです。';
+  $('tabL').setAttribute('aria-pressed', tab === 'L'); $('tabR').setAttribute('aria-pressed', tab === 'R');
+  // The name is read from the license itself, so the two always agree.
+  const title = pickLicense(LICENSE, {include: state.pick, holder: 'x', year: 2026})
+    .split(/\n(?:Version|Based on|\n)/)[0].replace(/\s+/g, ' ');
+  $('name').replaceChildren(...title.split(/ (?=\+)/).map(s => Object.assign(document.createElement('span'), {textContent: s})));
+  let text = '', err = '';
+  try {
+    text = tab === 'R' ? pickRobots(ROBOTS, state.pick)
+      : pickLicense(LICENSE, {include: state.pick, holder: state.holder.trim() || 'YOUR NAME', year: Number(state.year)});
+  } catch (e) { err = e.message; }
+  $('err').textContent = err; $('out').textContent = text; $('out').hidden = !text; $('copy').disabled = !text;
+  $('hint').textContent = tab === 'L' && !state.holder.trim() ? '著作権者名がまだ「YOUR NAME」です。使う前に入れてください。'
+    : tab === 'L' && ITEMS.some(i => i.group === 'region' && state.pick.includes(i.id)) ? '断る地域の会社でも、普通の検索、ブラウザ、GitHub などの置き場所としては使えます（第4.4条）。地域の外にある親会社は断りません。'
+    : tab === 'L' && ['google', 'xai', 'microsoft', 'meta'].some(i => state.pick.includes(i)) ? '普通の検索に載ること、ブラウザで見ること、GitHub などに置くことは、第4.4条で許可しています。' : '';
+  try { localStorage.setItem('pick', JSON.stringify(state)); } catch {}
+}
+const load = s => { if (s && Array.isArray(s.pick)) state = {pick: complete(s.pick), holder: String(s.holder ?? ''), year: String(s.year ?? state.year)}; };
+document.addEventListener('change', e => { if (e.target.id.startsWith('p-')) {
+  // Taking DeepSeek off also takes "all Chinese AI companies" off; putting that on puts DeepSeek on.
+  if (e.target.id === 'p-deepseek' && !e.target.checked) $('p-china-ai').checked = false;
+  state.pick = complete(IDS.filter(i => $('p-' + i).checked)); draw();
+} });
+$('holder').addEventListener('input', e => { state.holder = e.target.value; draw(); });
+$('year').addEventListener('input', e => { state.year = e.target.value; draw(); });
+PRESETS.forEach(([, ids], k) => $('preset' + k).addEventListener('click', () => { state.pick = [...ids]; draw(); }));
+$('tabL').addEventListener('click', () => { tab = 'L'; draw(); }); $('tabR').addEventListener('click', () => { tab = 'R'; draw(); });
+$('copy').addEventListener('click', async () => {
+  if (tab === 'L' && !state.holder.trim()) { $('err').textContent = 'コピーする前に、著作権者名を入れてください。'; $('holder').focus(); return; }
+  try { await navigator.clipboard.writeText($('out').textContent); $('copy').textContent = 'コピーしました'; }
+  catch { getSelection().selectAllChildren($('out')); $('copy').textContent = '選択しました。手動でコピーしてください'; }
+  setTimeout(() => { $('copy').textContent = 'コピー'; }, 2500);
+});
+try { load(JSON.parse(localStorage.getItem('pick'))); } catch {}
+window.claude?.hot?.snapshot?.(() => state);
+if (window.claude?.hot?.ready) window.claude.hot.ready(d => { load(d); draw(); });
+draw();
+}
+</script></body></html>

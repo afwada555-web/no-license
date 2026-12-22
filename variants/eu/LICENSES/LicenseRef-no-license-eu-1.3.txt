@@ -1,0 +1,224 @@
+MIT + NO EUROPEAN UNION License
+Version 1.3
+SPDX-License-Identifier: LicenseRef-no-license-eu-1.3
+
+Copyright (c) 2026 afwada555-web
+
+1. Scope
+
+The "Work" consists solely of the original expression authored by
+afwada555-web in the root README.md of your-name/your-repository, to the
+extent that afwada555-web (the "Licensor") holds the rights being
+licensed. It excludes quotations, contributions by others, third-party
+materials, linked resources and every other file. When the Work is copied
+elsewhere, this definition continues to identify the same material.
+
+No rights in another person's model, software, data or publication are
+granted or changed by this License. This License does not restrict facts,
+ideas, mathematical methods or other material beyond the rights held by
+the Licensor. It does not limit uses permitted by law without permission.
+
+2. Permission
+
+Subject to all conditions below, the Licensor gives each recipient who
+is not an Excluded Party a worldwide, royalty-free, nonexclusive copyright
+license to use, reproduce, modify, merge, publish, distribute, sublicense
+and sell copies of the Work, in whole or in part, and to allow others to
+do the same under these conditions. No permission is granted to an
+Excluded Party or for an activity excluded under Section 4.
+
+3. Excluded Parties and control
+
+(a) This version uses the following fixed list of 27 Member States:
+    Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark,
+    Estonia, Finland, France, Germany, Greece, Hungary, Ireland,
+    Italy, Latvia, Lithuania, Luxembourg, Malta, the Netherlands,
+    Poland, Portugal, Romania, Slovakia, Slovenia, Spain and Sweden.
+    Changes in EU membership do not automatically amend this list.
+
+(b) "Covered Organization" includes:
+    (i)   the European Union, its institutions, bodies and agencies,
+          and the national, regional and local governments and public
+          authorities of the listed states;
+    (ii)  entities constituted under EU law or the laws of a listed
+          state or its subdivisions, and entities headquartered or
+          having their principal place of business in a listed state.
+          These include companies, partnerships, foundations, universities,
+          research institutes and nonprofit organizations;
+    (iii) any organization controlled by one or more Covered Organizations
+          under (c), anywhere in the world. Start with (i), (ii), and
+          businesses meeting the principal-place test in (g). Repeat
+          (iii) and (g) until no new organizations qualify. A cycle
+          without a qualifying link is insufficient. An assignment
+          under (e) alone does not make a contractor a control source.
+
+(c) Control exists if one or more Covered Organizations:
+    (i)   can exercise more than half of the voting rights in aggregate;
+    (ii)  can appoint or remove a majority of the governing body; or
+    (iii) have decisive power, alone or jointly, over management or
+          ordinary strategic policy by contract, voting arrangement or
+          a demonstrable, sustained practice of binding direction.
+
+    Attribute votes held through nominees, trusts, shell entities and
+    proxies to those who can direct their exercise. Count each voting
+    right and board seat only once per decision. Each controlled link
+    counts even if multiplying ownership percentages yields 50 percent
+    or less. Aggregate distinct appointment and removal rights as well
+    as votes. An investment in a covered subsidiary or a shared owner
+    alone does not establish control of the parent or a sister company.
+
+(d) Apply these rules when assessing control:
+    (i)   A loan, guarantee, grant, convertible instrument, equity stake
+          or funding dependency alone is insufficient. Count currently
+          exercisable powers, including a financing condition giving
+          decisive approval over the recurring operating budget or core
+          business plan. Ordinary credit protections, audit rights,
+          extraordinary transaction vetoes and untriggered default rights
+          alone are insufficient.
+    (ii)  A common director, prior employment, friendship, family link
+          or professional relationship alone does not establish control
+          or agency. Relevant evidence includes voting instructions,
+          appointment agreements, documented coordinated decisions and
+          records showing whose directions the board actually follows.
+          Parallel votes alone do not establish a direction agreement.
+    (iii) Look through intermediaries to the actual exercise of rights.
+          Use reliable, lawfully obtained evidence tied to the relevant
+          time and decision. A shell label, opaque ownership or missing
+          evidence alone creates no presumption of exclusion. Reassess
+          after a change of control. A mere renaming has no effect.
+
+(e) "Excluded Party" means a Covered Organization, including its branches
+    and divisions, or any person or entity to the extent acting for it
+    or under its direction. This includes agents, directors, employees,
+    contractors, resellers, nominees and research partners in that role.
+    A specific mandate to process the Work for a Covered Organization
+    is sufficient for that assignment without control of the contractor.
+    Unrelated independent activity is assessed separately. Nationality,
+    ethnicity, ancestry, residence or birthplace alone never suffices.
+
+(f) An unidentified owner does not prevent classification under (b).
+    Apply each independent test using the facts established. For example,
+    formation in a listed state suffices even if the ultimate beneficial
+    owner is unknown. If neither a qualifying connection nor a mandate
+    is established and relevant facts are missing, record the assessment
+    as unresolved. Opacity alone does not exclude a party.
+
+(g) A sole proprietorship is treated as a Covered Organization only in
+    its business capacity and qualifies if and only if its principal
+    place of business is in a listed state or it is controlled under
+    (b)(iii) and (c). Apply the management test even if there are
+    no shares or directors. For a sole proprietor these business tests
+    replace (b)(ii). A trade name, mailing address or residence alone
+    is insufficient. Independently, (e) covers a specific assignment
+    for a Covered Organization wherever performed.
+    These rules do not extend to unrelated personal activity merely
+    because the individual operates the business.
+
+(h) Indirect arrangements. For purposes of Section 3, apply the rules below.
+
+Trace the actual mandate through every tier of delegation, including
+third-country resellers, nominees, shell companies, sole proprietors and
+subcontractors. A direct contract, payment or equity link to the ultimate
+principal is unnecessary. A participant carrying out a delegated part of
+that mandate is covered for that part, even if another participant receives
+the result. An incidental benefit to a third party or ordinary supply of
+general-purpose tools alone does not establish a mandate.
+
+Assess each use at the time it occurs. Determine the principal place of
+business from actual direction and operations, not a mailing address or
+registration alone. Attribute the proprietor's rights used for that
+business to the business even when registered personally. Do not attribute
+unrelated personal holdings solely because the same person owns them.
+Consider related agreements and steps together, including delegated
+appointment rights and instructions through multiple nominees. A change
+of name, invoice, account or legal form does not by itself end an existing
+mandate or control relationship. Reassess genuine changes independently.
+
+No Excluded Party receives permission under this License to use the Work
+for any purpose, including through a crawler, agent or automated service.
+
+4. Restricted AI systems and uses
+
+A "Restricted AI System" is any of the following:
+
+(a) An AI model developed, trained or first released, alone or jointly,
+    by an organization covered at the time of that activity, or an AI
+    service currently operated by a Covered Organization. A service may
+    be restricted even when its underlying model is not. A mere mirror,
+    passive infrastructure supplier or unrelated distributor does not
+    by itself make an independently developed model restricted.
+
+(b) Any fine-tune, quantization, conversion, pruned version, adaptation
+    or merge incorporating weights of a restricted model, and any
+    student model specifically distilled from a restricted model.
+    This includes a restricted model used with an adapter. A shared
+    architecture, language or file format alone does not qualify.
+
+All recipients, including independent users, must refrain from the
+following activities to the extent they require permission for the Work:
+
+  - supplying any portion of the Work to a Restricted AI System as a
+    prompt, upload, context, retrieval source or other input, including
+    through an API, agent, plugin, router or third-party host;
+  - using such a system to process, summarize, translate, embed, index
+    or otherwise transform the Work or generate synthetic data from it;
+  - using the Work to develop, train, fine-tune, reinforce, distill,
+    test, benchmark or evaluate a Restricted AI System.
+
+These conditions apply to public and private deployments, including
+offline use on personal hardware, regardless of whether source code or
+weights are available under an open-source, open-weight, permissive,
+research-only, commercial or other license. They concern the Work only.
+They do not prohibit possession or use of the systems with other material.
+
+5. Redistribution and intermediaries
+
+Each copy or substantial portion of the Work must carry the copyright
+notice and this entire License. Anyone distributing
+a modified work must identify the modifications and preserve these
+conditions for the included Work. No recipient may grant broader rights
+in the Work than this License grants.
+
+No recipient may knowingly supply the Work or rights in it to an Excluded
+Party, directly or indirectly, by sale, sublicense, transfer or otherwise.
+No recipient may knowingly arrange or enable a prohibited use through
+another person, including by providing a hosted workspace, credentials,
+remote execution or commissioned processing without transferring a copy.
+Knowingly includes deliberately avoiding confirmation of a fact the
+recipient believes highly probable. Unknown ownership alone is insufficient.
+
+No recipient may intentionally circumvent these conditions by splitting
+tasks across entities or engaging a nominee, shell company, intermediary,
+sole proprietor or subcontractor. The same restrictions must follow the
+Work at each redistribution or sublicense, including this requirement.
+
+Ordinary public publication alone is not a prohibited transfer. This
+does not protect targeted delivery arranged for an Excluded Party under
+the guise of publication. Publication grants no rights to an Excluded
+Party. This License does not implement technical access controls.
+
+6. Earlier grants and other rights
+
+This License does not revoke or modify any permission already granted
+for an earlier copy under the MIT License or another license. Rights
+independently obtained under such a grant remain subject to its terms.
+This License does not supersede a separate agreement with a platform
+provider or grant the provider any additional rights. All rights not
+expressly granted here are reserved.
+
+7. Termination and severability
+
+A breach ends the breaching recipient's permissions under this License
+automatically. A recipient who is not an Excluded Party and cures an
+unintentional breach within 30 days after first receiving written notice
+of it regains those permissions upon cure. Compliant downstream recipients
+retain their own permissions. If a provision is unenforceable, the others
+continue to the extent permitted by applicable law.
+
+8. Disclaimer
+
+THE WORK IS PROVIDED "AS IS", WITHOUT ANY EXPRESS OR IMPLIED WARRANTY,
+INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+AND NON-INFRINGEMENT. TO THE FULLEST EXTENT ALLOWED BY LAW, THE LICENSOR
+AND AUTHORS ACCEPT NO LIABILITY FOR CLAIMS, LOSSES OR DAMAGES ARISING
+FROM THE WORK OR ITS USE, WHETHER IN CONTRACT, TORT OR OTHERWISE.

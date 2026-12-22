@@ -1,0 +1,109 @@
+# robots.txt
+# This file asks the crawlers below not to access this site.
+# robots.txt is voluntary: a crawler that ignores it is not stopped by it.
+# The server-level block (nginx-ai-block.conf) is what actually refuses them.
+# License: see /LICENSE (Sections 4.2 and 4.3).
+
+# --- Anthropic ---
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+Disallow: /
+
+# --- OpenAI (blocking OAI-SearchBot also removes the site from ChatGPT search) ---
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Disallow: /
+
+# --- Google AI (Googlebot is not listed, so normal search still works) ---
+# Google-Extended is only a robots.txt token: it never appears as a visitor's
+# name, so the server cannot block it. AI answers inside Google Search follow
+# Googlebot, not this token.
+User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: GoogleOther-Image
+User-agent: GoogleOther-Video
+User-agent: Google-CloudVertexBot
+Disallow: /
+
+# --- xAI (names reported by third parties; actual use is unconfirmed) ---
+User-agent: GrokBot
+User-agent: xAI-Grok
+User-agent: Grok-DeepSearch
+User-agent: xAI-SearchBot
+Disallow: /
+
+# --- Meta (facebookexternalhit, which makes link previews, is not listed) ---
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: meta-webindexer
+User-agent: meta-externalads
+Disallow: /
+
+# --- Microsoft ---
+# Bingbot is not listed, so normal Bing search still works.
+
+# --- DeepSeek ---
+User-agent: DeepSeekBot
+Disallow: /
+
+# --- ByteDance ---
+User-agent: Bytespider
+User-agent: DoubaoBot
+Disallow: /
+
+# --- Huawei ---
+User-agent: PetalBot
+Disallow: /
+
+# --- Baidu (blocking this also removes the site from Baidu search) ---
+User-agent: Baiduspider
+User-agent: Baiduspider-image
+User-agent: Baiduspider-video
+User-agent: Baiduspider-news
+User-agent: Baiduspider-render
+User-agent: ERNIEBot
+Disallow: /
+
+# --- Tencent ---
+User-agent: Hunyuan
+Disallow: /
+
+# --- Moonshot AI ---
+User-agent: KimiBot
+User-agent: Kimi-SearchBot
+User-agent: Kimi-User
+User-agent: Kimi-Agent
+Disallow: /
+
+# --- Alibaba (Shenma / UC search) ---
+User-agent: YisouSpider
+Disallow: /
+
+# --- Sogou (Tencent) ---
+User-agent: Sogou web spider
+User-agent: Sogou inst spider
+Disallow: /
+
+# --- Qihoo 360 ---
+User-agent: 360Spider
+Disallow: /
+
+# --- Common Crawl (optional) ---
+# Many AI models, including open-weight models from Excluded Entities, are
+# trained on Common Crawl. Blocking CCBot closes that indirect route, but it
+# also keeps this site out of Common Crawl for everyone, including academic
+# researchers. Remove the "#" on the next two lines to block it.
+# User-agent: CCBot
+# Disallow: /
+
+# --- Everyone else ---
+# /__trap/ is a honeypot. No page should link to it except a hidden link
+# (see README). A crawler that obeys robots.txt never goes there, so any
+# visitor to /__trap/ is a crawler that ignores robots.txt, and the server
+# bans its IP address (nginx-ai-block.conf + fail2ban/).
+User-agent: *
+Disallow: /__trap/
+Allow: /

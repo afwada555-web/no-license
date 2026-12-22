@@ -1,0 +1,58 @@
+name: 対象リポジトリを設定してライセンスを作る
+on:
+  workflow_dispatch:
+    inputs:
+      repository:
+        description: "対象リポジトリ(所有者/名前)"
+        required: true
+      holder:
+        description: "著作権者名"
+        required: true
+      year:
+        description: "著作権の年"
+        required: true
+        default: "2026"
+      variant:
+        description: "版(root=本体、ほかは地域別)"
+        type: choice
+        options: [root, four, us-il, eu, sea, four-sea, us-il-sea]
+      files:
+        description: "対象ファイル(カンマ区切り。rootでは無視)"
+        default: "README.md"
+      exclude:
+        description: "対象から外す箇所(セミコロン区切り。英語推奨)"
+        default: ""
+      rights:
+        description: "対象部分の権利を持っています"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 作成して結果を表示
+        env:
+          REPOSITORY: ${{ inputs.repository }}
+          HOLDER: ${{ inputs.holder }}
+          YEAR: ${{ inputs.year }}
+          VARIANT: ${{ inputs.variant }}
+          FILES: ${{ inputs.files }}
+          EXCLUDE: ${{ inputs.exclude }}
+          RIGHTS: ${{ inputs.rights }}
+        run: |
+          node -e '
+            const e = process.env;
+            require("fs").writeFileSync("form.json", JSON.stringify({
+              repository: e.REPOSITORY.trim(), holder: e.HOLDER.trim(), year: Number(e.YEAR), variant: e.VARIANT,
+              files: e.FILES.split(",").map(s => s.trim()).filter(Boolean),
+              exclude: e.EXCLUDE.split(";").map(s => s.trim()).filter(Boolean), rightsConfirmed: e.RIGHTS === "true"}));'
+          node tool/build-license.mjs --config form.json --out out
+          {
+            find out -type f
+            echo '~~~~text'
+            find out -type f -exec cat {} +
+            echo '~~~~'
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,155 @@
+# no-license
+
+> **オープンソースはテロリストにも開かれている。だから全員を締め出してみた。**
+>
+> Open source is open even to terrorists. So we tried shutting everyone out.
+
+名前は MIT で始まりますが、オープンソースではありません。
+
+別名は **Clopen License**（開いていて、同時に閉じている）。語呂とノリで作りました。見ていたニュースは [MOTIVATION.md](MOTIVATION.md) にあります。
+
+## 実際に機能するかは不明です
+
+- **法的な効力**：有効かどうか、裁判で通用するかどうかは分かりません。弁護士の確認は受けていません。条文は Claude と ChatGPT に書かせたものです。
+- **技術的な効果**：ライセンスの文章だけでは、読まれること、コピーされること、AI の学習に使われることを止められません。クローラー対策も、名前や住所を偽る相手には効かないことがあります。
+- **使うとき**：大事なものに使う前に、専門家に相談してください。これは法律上の助言ではありません。
+
+**It is unknown whether this license actually works.** Its legal validity and enforceability are untested, no lawyer has reviewed it, and its terms were drafted with Claude and ChatGPT. The text alone cannot stop anyone from reading, copying or training on a work. This is not legal advice.
+
+## License 1.6
+
+MIT + NO CLAUDE + NO DEEPSEEK + NO OPENAI + NO GOOGLE + NO XAI + NO MICROSOFT + NO META + RESTRICTED COUNTRIES License
+
+Copyright (c) 2026 afwada555-web
+
+This project is distributed under a custom source-available license with
+MIT-style permissions, subject to the following exclusions:
+
+- NO ANTHROPIC / CLAUDE
+- NO OPENAI / CHATGPT
+- NO GOOGLE / GEMINI. Ordinary Google Search indexing is allowed (Section 4.4)
+- NO XAI / GROK
+- NO MICROSOFT / COPILOT. Yes, that includes GitHub, the site you are probably
+  reading this on. It may host this license but may not use it (Section 4.4)
+- NO META / LLAMA
+- NO DEEPSEEK
+- NO CHINESE AI DEVELOPERS named in Appendix A of the LICENSE, including
+  Alibaba (Qwen), Moonshot AI (Kimi), Zhipu AI / Z.ai (GLM), MiniMax,
+  StepFun, Baichuan, 01.AI (Yi), Tencent (Hunyuan), Baidu (ERNIE),
+  ByteDance (Doubao / Seed), Huawei (Pangu), Xiaomi (MiMo), and others
+- NO USE WITH THEIR MODELS, open-weight releases and derivatives included
+  (no training, fine-tuning, distillation, or evaluation)
+- NO CHINESE RESTRICTED ORGANIZATIONS
+- NO NORTH KOREAN RESTRICTED ORGANIZATIONS
+- NO IRANIAN RESTRICTED ORGANIZATIONS
+- NO RUSSIAN RESTRICTED ORGANIZATIONS
+- NO RULING COMMUNIST PARTIES (China, North Korea, Vietnam, Laos, Cuba)
+- NO DICTATORIAL GOVERNMENTS: governments rated a closed autocracy by V-Dem for
+  three years running. Their people, opposition and exiles are not excluded
+- NO TERRORIST ORGANIZATIONS, whatever their religion or ideology, including ISIL
+  and Al-Qaida. Religion alone never excludes anyone
+- NO CRAWLING by the crawlers in Appendix C, or any other crawler they operate
+
+The [root LICENSE](LICENSE) covers affiliates, successors and entities
+under direct, indirect or joint control. Unknown ownership alone does
+not establish exclusion. The country and list requirements in paragraph
+(b) of "Restricted Organization" both apply to that test.
+
+For sole proprietors, a principal place of business in a Restricted Country
+or qualifying control covers business activities without requiring a list
+entry. An intermediary mandate covers that assignment. Nationality or
+residence alone never suffices, nor does political opinion or ordinary party
+membership. See [判定表と38事例](CONTROL-EXAMPLES.md).
+
+This repository keeps only the current version of each license. Rights already granted under earlier versions remain unaffected.
+
+[迂回経路の判定例と限界](REVIEW-INDIRECT-USE.md)には、第三国の再委託、名義会社、個人事業主、遠隔利用の判定例と限界をまとめています。
+
+## Crawler blocking
+
+The `crawler-blocking/` folder holds files for a website that mirrors this project. They do not work on GitHub itself.
+
+- `robots.txt`: put at the site root. Asks the excluded crawlers not to visit, and forbids the `/__trap/` honeypot to every crawler.
+- `nginx-ai-block.conf`: refuses the excluded crawlers with 403 by name, logs visits to `/__trap/`, and limits how fast one address can request pages.
+- `fail2ban/`: bans for 7 days any address that enters `/__trap/`. This catches crawlers that ignore robots.txt even when they pretend to be a browser.
+- `update-asn-blocklist.sh`: optional, off by default. Refuses whole cloud networks of Alibaba, Tencent, Huawei, Baidu and ByteDance. It also refuses ordinary visitors on those networks, so read the notes in the script first.
+- `tdmrep.json`: put at `/.well-known/tdmrep.json`. Machine-readable reservation of text and data mining rights.
+
+For the honeypot to work, add one hidden link to your pages, for example:
+
+```html
+<a href="/__trap/" rel="nofollow" aria-hidden="true" tabindex="-1" style="display:none">.</a>
+```
+
+Crawlers that obey robots.txt never follow it, so ordinary search engines are not banned.
+
+What this cannot stop: operators that route requests through many ordinary home routers and rented servers, change addresses constantly, and behave like people. Keep anything secret behind a login.
+
+## 必要な除外だけを取り出す
+
+全部入りの LICENSE から、選んだ除外だけを入れたライセンスを作れます。
+
+- **画面で選ぶ**　[docs/index.html](docs/index.html) をダウンロードしてブラウザで開き、札を選んでコピーします。
+- **コマンドで選ぶ**　`node tool/pick-license.mjs --pick openai,google --holder "名前" --year 2026`。選べる項目は `--list` で表示します（AI企業8、組織7、国・地域11）。結果は `out/picked/` に LICENSE と robots.txt として出ます。
+
+アメリカや東南アジアのような国・地域は、政府だけでなく、そこにある会社や大学もまとめて断ります。中国、北朝鮮、イラン、ロシアは、政府と制裁対象の組織だけです。地域の条文は本体の LICENSE にはなく、この道具だけが作ります。
+
+1つも選ばなければ（`--pick none`）、普通の MIT License になります。
+
+LICENSE、robots.txt、`tool/pick.mjs`、`tool/page.html` を変えたら、`node tool/build-page.mjs` で画面を作り直し、`node tool/test-pick.mjs` で確かめてください。
+
+中国の AI 企業（DeepSeek を含む）と制裁対象の組織だけを断る版は、[英語の正文](variants/china/LICENSE)と[日本語の参考訳](variants/china/LICENSE.ja.txt)を並べて置いています。この版だけは、個人事業主にも会社と同じく制限リストへの掲載を求めます。
+
+## 対象リポジトリの設定
+
+どのリポジトリ向けの文面を作るかは、人が指定します。プログラムは対象を推測せず、対象リポジトリへの書き込みもしません。
+
+- **GitHub の画面から**　Actions →「対象リポジトリを設定してライセンスを作る」→ Run workflow で入力します。結果は実行ページの Summary に表示されます。
+- **手元で**　[target.json](target.json) を書き換え、`node tool/build-license.mjs` を実行します。`out/` に出力されます。
+
+| 項目 | 内容 |
+|---|---|
+| `repository` | 対象リポジトリ（`所有者/名前`） |
+| `holder`・`year` | 著作権者と年 |
+| `variant` | `root`（本体）、`four`、`us-il`、`eu`、`sea`、`four-sea`、`us-il-sea` |
+| `files`・`exclude` | 対象ファイルと、対象から外す箇所（`root` では使いません） |
+| `rightsConfirmed` | 対象部分の権利を持つことを確認して `true` にします |
+
+出力を読んで確認してから、自分で対象リポジトリに置いてください。`root` は同梱した資料全体が対象です。
+
+## 配布条件の別案（地域別）
+
+このリポジトリ自体の配布条件は [ルートの LICENSE](LICENSE) を参照してください。以下は別途採用するための文案です。
+
+リポジトリの一部（例では README.md の自作部分）だけに付ける、地域別の配布条件の文案です。各版は独立した英文案で、対象は仮の `your-name/your-repository` にしてあります。使うときは、上の「対象リポジトリの設定」で自分のものに置き換えてください。ここに置いてあるだけで、このリポジトリの配布条件が変わることはありません。標準 MIT とは異なるソース公開型の条件です。
+
+| 版 | 対象国・地域 | 英文全文 | 適用範囲 |
+|---|---|---|---|
+| 4か国版 1.2 | 中国・北朝鮮・イラン・ロシア。Anthropic と DeepSeek も指定 | [全文](variants/four/LICENSES/LicenseRef-no-license-four-1.2.txt) | [範囲](variants/four/LICENSE-SCOPE.md)・[判定例](variants/four/CONTROL-EXAMPLES.md) |
+| 米国・イスラエル版 1.3 | 米国・イスラエル | [全文](variants/us-il/LICENSES/LicenseRef-no-license-us-il-1.3.txt) | [範囲](variants/us-il/LICENSE-SCOPE.md)・[判定例](variants/us-il/CONTROL-EXAMPLES.md) |
+| EU加盟国版 1.3 | EU機関・加盟27か国と国外支配先。所有者不明の会社・個人事業主は条件別に判定 | [全文](variants/eu/LICENSES/LicenseRef-no-license-eu-1.3.txt) | [範囲](variants/eu/LICENSE-SCOPE.md)・[判定例](variants/eu/CONTROL-EXAMPLES.md) |
+| 東南アジア単独版 1.3 | 東南アジア11か国 | [全文](variants/sea/LICENSES/LicenseRef-no-license-sea-1.3.txt) | [範囲](variants/sea/LICENSE-SCOPE.md)・[判定例](variants/sea/CONTROL-EXAMPLES.md) |
+| 4か国＋東南アジア版 1.3 | 15か国。Anthropic と DeepSeek の指定を維持。第4条のAIの地域条件は15か国に拡張 | [全文](variants/four-sea/LICENSES/LicenseRef-no-license-four-sea-1.3.txt) | [範囲](variants/four-sea/LICENSE-SCOPE.md)・[判定例](variants/four-sea/CONTROL-EXAMPLES.md) |
+| 米国・イスラエル＋東南アジア版 1.3 | 13か国 | [全文](variants/us-il-sea/LICENSES/LicenseRef-no-license-us-il-sea-1.3.txt) | [範囲](variants/us-il-sea/LICENSE-SCOPE.md)・[判定例](variants/us-il-sea/CONTROL-EXAMPLES.md) |
+
+[国連 M49 の東南アジア区分](https://unstats.un.org/unsd/methodology/m49/)に沿い、ブルネイ、カンボジア、インドネシア、ラオス、マレーシア、ミャンマー、フィリピン、シンガポール、タイ、東ティモール、ベトナムを指定しました。
+
+## 適用の考え方
+
+- 採用する場合は1版を選び、対応する LICENSE-SCOPE.md と、選択した版の英文を LICENSES 内のパスを保って扱います。過去の MIT 許諾は維持します。指定していないファイル、第三者の寄稿や引用には適用しません。
+- 第3条は対象組織と海外子会社・孫会社を含む直接・間接支配先、代理業務を扱います。個人の国籍だけでは除外しません。第4条は対象文章をAIで扱う場合の条件です。公開ウェイトやオフライン実行も含みます。各版の英文が判定基準です。
+- 全6版に実質支配判定表と各21事例を収録しました。所有者不明だけでは除外せず、個人事業主の事業上の利用・代理業務・私的利用を区別します。従前の許諾は維持します。実際に機能するかは不明で、法的な有効性は未検証です。
+
+## クローラー対策
+
+公開リポジトリの中身は、誰でも読めます。GitHub 上で閲覧を制限できるのは、非公開設定とアクセス権だけです。リポジトリ内のファイルは github.com の配信設定を変えません。認可済みアプリや利用規約による別の権限も変更しません。
+
+上記の [個別指定版](crawler-blocking/robots.txt) と別に、自分で管理する専用ホスト向けに、協調的なクローラー向けの [robots.txt](robots.txt) と、識別できたボットに HTTP 403 を返す [Fetch API ミドルウェア](crawler/guard.mjs) を収録しています。全サイトのインデックスを抑止する設定です。他のサイトと共有するホストにはそのまま配置しないでください。
+
+1. 専用ホストの最上位 /robots.txt で配信します。
+2. 全パスで静的ファイルやキャッシュより先に guard(request, next) を通します。既定のエクスポートは env.ASSETS.fetch を提供する環境用です。直接の配信元にも同じ制限を設定するか、外からの直接アクセスを閉じます。
+3. Node.js 22 以降で `node crawler/test.mjs` を実行します。本番でもボットの 403、通常ブラウザの応答、/robots.txt の 200 を確認します。
+
+名前を偽るボットや確認に答えないボットを止めるリバースプロキシと、転載の出所を確かめる透かしは [crawler/bot-gate](crawler/bot-gate/README.md) にあります。
+
+User-Agent は偽装できます。誤検知もあり、認証の代用にはなりません。機密資料は認証必須にしてください。国別 IP 遮断は行いません。[RFC 9309](https://www.rfc-editor.org/rfc/rfc9309.html) ／ [GitHub のリポジトリ公開範囲](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)

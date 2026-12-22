@@ -1,0 +1,416 @@
+MIT + NO DEEPSEEK + NO CHINESE AI DEVELOPERS + NO RESTRICTED ORGANIZATIONS OF
+CHINA License
+Based on version 1.6 of the no-license text. Selected exclusions only.
+The sole proprietorship test in Sections 1 and 2 is modified, and Section 10
+is added.
+
+Copyright (c) 2026 afwada555-web
+
+This is a source-available license with MIT-style permissions. Because it
+excludes specific persons and organizations, it does not meet the Open Source
+Definition and is not an open source license.
+
+===============================================================================
+1. Definitions
+===============================================================================
+
+"Covered Materials" means the software, source code, object code,
+documentation, text, research results, papers, datasets, benchmarks,
+evaluation suites, prompts, configuration files, model weights, and any other
+materials distributed with this license notice, together with any
+modifications or derivative works of them.
+
+"Restricted Country" means the People's Republic of China, including the Hong
+Kong and Macau Special Administrative Regions.
+
+"Restricted Lists" means each of the following lists, as amended from time
+to time, including any successor list:
+  (a) the Entity List and the Military End-User List of the U.S. Department
+      of Commerce, Bureau of Industry and Security (15 C.F.R. Part 744);
+  (b) the Specially Designated Nationals and Blocked Persons List and the
+      Non-SDN Chinese Military-Industrial Complex Companies List of the U.S.
+      Department of the Treasury, Office of Foreign Assets Control;
+  (c) the list of Chinese military companies published by the U.S.
+      Department of Defense under Section 1260H of the William M. (Mac)
+      Thornberry National Defense Authorization Act for Fiscal Year 2021;
+  (d) the consolidated list of persons, groups and entities subject to
+      European Union financial sanctions; and
+  (e) the End User List published by the Ministry of Economy, Trade and
+      Industry of Japan.
+
+"Restricted Organization" means any of the following:
+  (a) the government of a Restricted Country, and any ministry, agency,
+      department, state-owned enterprise, political party organ, armed force,
+      militia, intelligence service, or security service of a Restricted
+      Country, including the Chinese Communist Party and the People's
+      Liberation Army;
+  (b) any entity that is organized under the laws of, headquartered in, or
+      has its principal place of business in a Restricted Country and that
+      appears on any Restricted List;
+  (c) any university, research institute, academy, or laboratory that is
+      located in a Restricted Country and that is either owned or controlled
+      by an organization described in (a), or appears on any Restricted
+      List;
+  (d) [not used in this version];
+  (e) [not used in this version]; and
+  (f) [not used in this version].
+
+"Named Developer" means each organization listed in Appendix A.
+
+"Excluded Entity" means each of the following:
+  (a) [not used in this version];
+  (b) each Named Developer;
+  (c) each Restricted Organization;
+  (d) any Affiliate of an organization described in (a) through (c),
+      wherever that Affiliate is located;
+  (e) any successor or assign of an organization described in (a)
+      through (d);
+  (f) any Authorized Intermediary, only in that capacity;
+  (g) a sole proprietorship as specified in Section 2, only in its
+      business capacity; and
+  (h) any entity controlled, alone or jointly, by one or more entities
+      in (a) through (e), (g) or this paragraph (h), wherever located.
+      Start with (a) through (e) and the listed sole proprietorship
+      test in Section 2(i). Apply (g) and (h) at each successive tier until
+      no new entities qualify. A circular chain alone cannot establish
+      exclusion. An intermediary's role alone is not a control link.
+
+"Affiliate" means any entity that directly or indirectly controls, is
+controlled by, or is under common control with another entity. Common
+control requires control of each entity by the same person or group.
+A common minority investor alone does not suffice.
+
+"Control" exists when a person or entity, alone or jointly with others:
+  (i)   owns or can exercise more than half of the voting rights;
+  (ii)  can appoint or remove a majority of the governing body; or
+  (iii) has decisive power over management or ordinary strategic policy
+        by contract, voting arrangement or a demonstrable, sustained
+        practice of binding direction.
+
+For paragraph (h) of "Excluded Entity", aggregate the rights of qualifying
+entities. Attribute votes held through nominees, trusts, shell entities and
+proxies to those who can direct their exercise. Count each voting right
+and board seat only once per decision. Control continues through each
+controlling link even if the product of stakes is 50 percent or less.
+A branch or division is part of the organization to which it belongs.
+
+Apply the following rules when assessing control:
+  (i)   A loan, guarantee, grant, convertible instrument, equity stake
+        or funding dependency alone is insufficient. Count currently
+        exercisable powers, including a financing condition giving
+        decisive approval over the recurring operating budget or core
+        business plan. Ordinary credit protections, audit rights,
+        extraordinary transaction vetoes and untriggered default rights
+        alone are insufficient.
+  (ii)  A common director, prior employment, friendship, family link
+        or professional relationship alone does not establish control
+        or agency. Relevant evidence includes voting instructions,
+        appointment agreements, documented coordinated decisions and
+        records showing whose directions the board actually follows.
+        Parallel votes alone do not establish a direction agreement.
+  (iii) Look through intermediaries to the actual exercise of rights.
+        Use reliable, lawfully obtained evidence tied to the relevant
+        time and decision. A shell label, opaque ownership or missing
+        evidence alone creates no presumption of exclusion. Reassess
+        after a change of control. A mere renaming has no effect.
+
+An unidentified owner does not prevent classification on other grounds.
+Apply each test independently, including every condition it requires.
+For example, paragraph (b) of "Restricted Organization" still requires
+both the specified country connection and a Restricted List entry.
+If no ground is established and relevant evidence is missing, treat the
+assessment as unresolved. Uncertainty alone creates no exclusion.
+
+"Authorized Intermediary" means any person or entity, including an
+employee, director, officer, contractor, agent, nominee, research partner,
+distributor, reseller, or cloud or hosting provider, while acting on behalf
+of, at the direction of, or for the benefit of an entity described in
+(a) through (e), (g) or (h) of "Excluded Entity". A specific mandate to
+process Covered Materials for such an entity suffices for that assignment
+without control of the contractor. Assess unrelated activity separately.
+
+For purposes of Sections 1 and 2, apply the following rules.
+
+Trace the actual mandate through every tier of delegation, including
+third-country resellers, nominees, shell companies, sole proprietors and
+subcontractors. A direct contract, payment or equity link to the ultimate
+principal is unnecessary. A participant carrying out a delegated part of
+that mandate is covered for that part, even if another participant receives
+the result. An incidental benefit to a third party or ordinary supply of
+general-purpose tools alone does not establish a mandate.
+
+Assess each use at the time it occurs. Determine the principal place of
+business from actual direction and operations, not a mailing address or
+registration alone. Attribute the proprietor's rights used for that
+business to the business even when registered personally. Do not attribute
+unrelated personal holdings solely because the same person owns them.
+Consider related agreements and steps together, including delegated
+appointment rights and instructions through multiple nominees. A change
+of name, invoice, account or legal form does not by itself end an existing
+mandate or control relationship. Reassess genuine changes independently.
+
+These rules do not expand the Restricted Lists.
+
+"Excluded Models" means:
+  (a) the model families listed in Appendix B;
+  (b) any other machine learning model whose weights or parameters were
+      first released, published, or deployed by an Excluded Entity, whether
+      under an open-weight, open-source, or proprietary license; and
+  (c) any derivative of a model described in (a) or (b), including any
+      fine-tuned, merged, pruned, quantized, distilled, or adapter-augmented
+      version, by whomever made.
+
+"Excluded Services" means any product, service, application, API, agent,
+model, or system owned, operated, or controlled by an Excluded Entity,
+including the services listed in Appendix B and the crawlers listed in
+Appendix C, together with any successors or renamed versions of them.
+
+"AI Use" means using Covered Materials, in whole or in part, to train,
+pre-train, post-train, fine-tune, apply reinforcement learning to, distill,
+evaluate, benchmark, align, or otherwise develop or improve any machine
+learning model, or to build any dataset intended for such purposes.
+
+===============================================================================
+2. Natural Persons
+===============================================================================
+
+Nothing in this license excludes any natural person on the basis of
+nationality, citizenship, ethnicity, national origin, religion, or place of
+residence.
+A natural person is excluded only while acting as an Authorized
+Intermediary or in the business capacity described below.
+
+Political opinion, or ordinary membership of any party, alone never excludes
+a natural person.
+
+Religion, religious practice, dress, language or membership of a religious
+community alone never excludes a natural person or an organization.
+
+For paragraph (g) of "Excluded Entity", a sole proprietorship is covered
+in its business capacity if and only if:
+  (i)  its principal place of business is in a Restricted Country and the
+       business, or its proprietor, appears on a Restricted List; or
+  (ii) it is controlled under paragraph (h) of "Excluded Entity".
+Apply the management test even without shares or a board. For a sole
+proprietor this business test replaces paragraph (b) of "Restricted
+Organization" and, like that paragraph, requires both the country connection
+and a Restricted List entry under (i).
+A trade name, mailing address or residence alone is insufficient.
+
+An independent sole proprietor acting as an Authorized Intermediary is
+covered for that assignment wherever performed. Neither business status
+nor a mandate extends by itself to unrelated personal activities.
+Sections 4 and 5 continue to apply according to their terms.
+
+===============================================================================
+3. Grant of Permission
+===============================================================================
+
+Subject to the conditions below, permission is hereby granted, free of
+charge, to any person obtaining a copy of the Covered Materials, other than
+an Excluded Entity, to deal in the Covered Materials without restriction,
+including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Covered
+Materials, and to permit persons to whom the Covered Materials are furnished
+to do so.
+
+The above copyright notice and this license notice shall be included in all
+copies or substantial portions of the Covered Materials.
+
+===============================================================================
+4. Exclusions
+===============================================================================
+
+4.1  No rights of any kind are granted to any Excluded Entity under this
+     license. An Excluded Entity may not use, copy, modify, merge, publish,
+     distribute, sublicense, sell, retain, or perform any AI Use with the
+     Covered Materials.
+
+4.2  The copyright holder reserves all rights of text and data mining, and
+     all rights of AI Use, with respect to every Excluded Entity, every
+     Excluded Model, and every Excluded Service. Where applicable law permits
+     such a reservation, including Article 4(3) of Directive (EU) 2019/790,
+     this paragraph is that reservation. The copyright holder also expresses
+     it in machine-readable form, including through robots.txt, the TDM
+     Reservation Protocol, and HTTP headers where the Covered Materials are
+     hosted.
+
+4.3  No Excluded Service may access, crawl, scrape, collect, index, cache,
+     or store the Covered Materials. This applies to every crawler operated
+     by or for an Excluded Entity, whether or not it is listed in Appendix C
+     and whatever user-agent string it presents. It applies equally to any
+     crawler that conceals or misrepresents its identity, operator, or
+     origin, including by presenting a browser's or another crawler's
+     user-agent string, or by routing requests through proxies, residential
+     IP addresses, rented cloud servers, or compromised devices.
+
+===============================================================================
+5. Conditions on All Licensees
+===============================================================================
+
+5.1  You may not provide, license, sublicense, sell, assign, or otherwise
+     transfer the Covered Materials, or any right in them, to an Excluded
+     Entity.
+
+5.2  You may not perform any AI Use of the Covered Materials for the benefit
+     of any Excluded Model. This includes fine-tuning, evaluating, or
+     distilling into an open-weight Excluded Model that you run yourself.
+
+5.3  You may not provide the Covered Materials, in whole or in part, as
+     input to an Excluded Service under any terms that allow an Excluded
+     Entity to retain the Covered Materials or to perform any AI Use with
+     them.
+
+5.4  If you distribute the Covered Materials or any derivative work of
+     them, you must distribute them under this license or under terms that
+     contain restrictions at least as protective as Sections 4 and 5.
+
+5.5  You may not take any step whose purpose is to circumvent this license,
+     including routing the Covered Materials to an Excluded Entity through a
+     third party, a shell company, or a mirror.
+
+5.6  You may not knowingly enable an Excluded Entity to use the Covered
+     Materials through a hosted workspace, shared credentials, remote
+     execution or a commissioned job, even if no copy changes hands.
+     This also applies to intentionally splitting a prohibited operation
+     across participants. Knowingly includes deliberately avoiding
+     confirmation of a fact you believe highly probable. Unidentified
+     ownership alone does not meet that test. Sections 4 and 5.1 through
+     5.5 remain independently applicable without any new knowledge
+     requirement.
+
+5.7  Alternative terms under Section 5.4 must preserve the scope and
+     effect of the definitions, capacity rules and appendices supporting
+     Sections 4 and 5, including this condition on further distribution.
+     Merely retaining the section numbers or names is insufficient.
+
+===============================================================================
+6. Compliance with Law
+===============================================================================
+
+Nothing in this license requires any person to violate applicable law.
+Licensees remain responsible for complying with all applicable export
+control and sanctions laws. This license does not grant any authorization
+under such laws.
+
+===============================================================================
+7. Earlier Versions
+===============================================================================
+
+Rights already granted for earlier copies of the Covered Materials under other
+terms remain in effect. This license applies only to copies distributed with
+this license notice.
+
+===============================================================================
+8. Termination
+===============================================================================
+
+Any use of the Covered Materials in violation of this license automatically
+terminates all rights granted to the violating party under this license.
+Rights validly received from you by third parties who comply with this
+license are not terminated.
+
+===============================================================================
+9. Disclaimer of Warranty and Limitation of Liability
+===============================================================================
+
+THE COVERED MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE COVERED MATERIALS OR THE USE
+OR OTHER DEALINGS IN THE COVERED MATERIALS.
+
+===============================================================================
+10. Language
+===============================================================================
+
+The English text of this license is the only authoritative text. Any
+translation is provided for reference only. If a translation differs from the
+English text, the English text prevails.
+
+===============================================================================
+Appendix A. Named Developers
+===============================================================================
+
+This list is illustrative and not exhaustive. Each entry includes the
+organization's Affiliates. The definitions in Section 1 apply whether or not
+an organization appears here.
+
+Chinese AI developers
+  - DeepSeek (Hangzhou DeepSeek Artificial Intelligence Basic Technology
+    Research Co., Ltd.) and High-Flyer (幻方量化)
+  - Alibaba Group Holding Limited, including Alibaba Cloud and Tongyi Lab
+  - Ant Group Co., Ltd.
+  - Moonshot AI (月之暗面)
+  - Zhipu AI / Z.ai (Beijing Zhipu Huazhang Technology Co., Ltd.)
+  - MiniMax (稀宇科技)
+  - StepFun (阶跃星辰)
+  - Baichuan Intelligence (百川智能)
+  - 01.AI (零一万物)
+  - Tencent Holdings Limited
+  - Baidu, Inc.
+  - ByteDance Ltd.
+  - Huawei Technologies Co., Ltd.
+  - Xiaomi Corporation
+  - iFlytek Co., Ltd.
+  - SenseTime Group Inc.
+  - Megvii Technology Limited
+  - CloudWalk Technology Co., Ltd.
+  - Meituan
+  - Kuaishou Technology
+  - Kunlun Tech Co., Ltd. (including Skywork AI)
+  - ModelBest (面壁智能)
+  - Shanghai Artificial Intelligence Laboratory
+  - Beijing Academy of Artificial Intelligence (BAAI)
+
+===============================================================================
+Appendix B. Excluded Model Families and Services
+===============================================================================
+
+This list is illustrative and not exhaustive. Each entry includes all
+versions, sizes, variants, and successors, and both open-weight and
+closed releases.
+
+  - DeepSeek, including DeepSeek-V, DeepSeek-R, DeepSeek-Coder, DeepSeek-VL,
+    and Janus (DeepSeek)
+  - Qwen, QwQ, Tongyi, and Wan (Alibaba)
+  - Ling and Ring (Ant Group)
+  - Kimi (Moonshot AI)
+  - GLM, ChatGLM, CogVLM, and CogVideoX (Zhipu AI / Z.ai)
+  - MiniMax, abab, and Hailuo (MiniMax)
+  - Step (StepFun)
+  - Baichuan (Baichuan Intelligence)
+  - Yi (01.AI)
+  - Hunyuan (Tencent)
+  - ERNIE and Wenxin (Baidu)
+  - Doubao, Seed, and UI-TARS (ByteDance)
+  - Pangu (Huawei)
+  - MiMo (Xiaomi)
+  - Spark (iFlytek)
+  - SenseNova (SenseTime)
+  - LongCat (Meituan)
+  - Kling (Kuaishou)
+  - Skywork (Kunlun Tech)
+  - MiniCPM (ModelBest)
+  - InternLM, InternVL, and Intern-S (Shanghai Artificial Intelligence
+    Laboratory)
+  - Emu and Aquila (BAAI)
+
+===============================================================================
+Appendix C. Excluded Crawlers
+===============================================================================
+
+This list is illustrative and not exhaustive. Section 4.3 applies to every
+crawler operated by or for an Excluded Entity.
+
+  - DeepSeekBot (DeepSeek)
+  - Bytespider, DoubaoBot (ByteDance)
+  - PetalBot (Huawei)
+  - Baiduspider, in all variants, and ERNIEBot (Baidu)
+  - Hunyuan (Tencent)
+  - KimiBot, Kimi-SearchBot, Kimi-User, Kimi-Agent (Moonshot AI)
+  - YisouSpider (Alibaba)
+  - Sogou web spider (Sogou / Tencent)
+  - 360Spider (Qihoo 360)
