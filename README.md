@@ -111,7 +111,7 @@ This repository keeps only the current version of each license. Rights already g
 - **画面で選ぶ**　[docs/index.html](docs/index.html) をダウンロードしてブラウザで開き、札を選んでコピーします。
 - **コマンドで選ぶ**　`node tool/pick-license.mjs --pick openai,google --holder "名前" --year 2026`。選べる項目は `--list` で表示します（AI企業8、組織7、国・地域13）。結果は `out/picked/` に LICENSE と robots.txt として出ます。
 
-アメリカや日本のような国・地域は、政府だけでなく、そこにある会社や大学もまとめて断ります。中国、北朝鮮、イラン、ロシアは、政府、軍、国有企業、国が所有・支配する大学や研究所、制裁対象の組織を断ります。国や地域をまるごと断る条文は、本体の LICENSE にはありません。この道具と、下の「配布条件の別案（地域別）」にだけあります。
+選べる国・地域は、アメリカ、カナダ、EU、イギリス、イスラエル、**日本、韓国**、インド、東南アジア、西アジア（中東）、アフリカ、中南米・カリブ、オセアニアの13です。どれも同じ条件で、政府だけでなく、そこにある会社や大学もまとめて断ります。中国、北朝鮮、イラン、ロシアは、政府、軍、国有企業、国が所有・支配する大学や研究所、制裁対象の組織を断ります。国や地域をまるごと断る条文は、本体の LICENSE にはありません。この道具と、下の「配布条件の別案（地域別）」にだけあります。
 
 1つも選ばなければ（`--pick none`）、普通の MIT License になります。
 
@@ -140,7 +140,7 @@ LICENSE、robots.txt、`tool/pick.mjs`、`tool/page.html` を変えたら、`nod
 
 このリポジトリ自体の配布条件は [ルートの LICENSE](LICENSE) を参照してください。以下は別途採用するための文案です。
 
-選択ツールより先に作った、別の文案です。条件も選択ツールのものとは違い、選べる組み合わせは下の6つだけです。AI の扱いは、こちらのほうが厳しくなります。本体は、AI に読ませる、要約させる、翻訳させるだけなら「AI利用」に含めません（除外サービスへの入力は第5.3条の範囲で制限します）。地域別の版は、対象の AI への入力、要約、翻訳、検索用の取り込みも禁じます。リポジトリの一部（例では README.md の自作部分）だけに付けます。各版は独立した英文案で、対象は仮の `your-name/your-repository` にしてあります。使うときは、上の「対象リポジトリの設定」で自分のものに置き換えてください。ここに置いてあるだけで、このリポジトリの配布条件が変わることはありません。標準 MIT とは異なるソース公開型の条件です。
+選択ツールより先に作った、別の文案です。条件も選択ツールのものとは違い、選べる組み合わせは下の6つだけです。日本と韓国を断る版はここにはないので、選択ツールで作ってください。AI の扱いは、こちらのほうが厳しくなります。本体は、AI に読ませる、要約させる、翻訳させるだけなら「AI利用」に含めません（除外サービスへの入力は第5.3条の範囲で制限します）。地域別の版は、対象の AI への入力、要約、翻訳、検索用の取り込みも禁じます。リポジトリの一部（例では README.md の自作部分）だけに付けます。各版は独立した英文案で、対象は仮の `your-name/your-repository` にしてあります。使うときは、上の「対象リポジトリの設定」で自分のものに置き換えてください。ここに置いてあるだけで、このリポジトリの配布条件が変わることはありません。標準 MIT とは異なるソース公開型の条件です。
 
 | 版 | 対象国・地域 | 英文全文 | 適用範囲 |
 |---|---|---|---|
@@ -186,7 +186,7 @@ Take only the exclusions you want from the full LICENSE.
 - **On a page**: download [docs/index.html](docs/index.html), open it in a browser, choose the plates and copy. It has an English mode.
 - **On the command line**: `node tool/pick-license.mjs --pick openai,google --holder "Your Name" --year 2026`. `--list` shows the choices: 8 for AI companies, 7 for organizations, 13 for countries and regions. The result goes to `out/picked/`.
 
-Choosing a country or region such as the United States or Japan refuses the companies and universities based there as well as the government. China, North Korea, Iran and Russia are different: that choice refuses the government, armed forces, state-owned enterprises, universities and laboratories owned or controlled by the state, and sanctioned organizations. The root LICENSE has no whole-country terms. Only this tool and the regional drafts below do.
+The 13 countries and regions are the United States, Canada, the EU, the United Kingdom, Israel, **Japan, South Korea**, India, Southeast Asia, Western Asia (the Middle East), Africa, Latin America and the Caribbean, and Oceania. All get the same terms: choosing one refuses the companies and universities based there as well as the government. China, North Korea, Iran and Russia are different: that choice refuses the government, armed forces, state-owned enterprises, universities and laboratories owned or controlled by the state, and sanctioned organizations. The root LICENSE has no whole-country terms. Only this tool and the regional drafts below do.
 
 Choose nothing (`--pick none`) and you get the plain MIT License.
 
@@ -194,7 +194,7 @@ A version that refuses only the 24 Chinese AI companies named in Appendix A and 
 
 ### Regional drafts
 
-`variants/` also holds six separate drafts written before the picker: [four countries](variants/four/LICENSE-SCOPE.md), [US and Israel](variants/us-il/LICENSE-SCOPE.md), [EU](variants/eu/LICENSE-SCOPE.md), [Southeast Asia](variants/sea/LICENSE-SCOPE.md), and two combinations. Their terms differ from the picker's and are stricter about AI: they also forbid giving the work to a covered AI system to summarize, translate or index. The root LICENSE does not count reading, summarizing or translating as AI Use, though Section 5.3 limits what may be sent to an excluded service. They are templates for a placeholder repository, and keeping them here does not change the terms of this repository. To fill one in, edit [target.json](target.json) and run `node tool/build-license.mjs`, or use the workflow under Actions. The notes are in Japanese; the license texts are in English.
+`variants/` also holds six separate drafts written before the picker: [four countries](variants/four/LICENSE-SCOPE.md), [US and Israel](variants/us-il/LICENSE-SCOPE.md), [EU](variants/eu/LICENSE-SCOPE.md), [Southeast Asia](variants/sea/LICENSE-SCOPE.md), and two combinations. None of them covers Japan or South Korea; use the picker for those. Their terms differ from the picker's and are stricter about AI: they also forbid giving the work to a covered AI system to summarize, translate or index. The root LICENSE does not count reading, summarizing or translating as AI Use, though Section 5.3 limits what may be sent to an excluded service. They are templates for a placeholder repository, and keeping them here does not change the terms of this repository. To fill one in, edit [target.json](target.json) and run `node tool/build-license.mjs`, or use the workflow under Actions. The notes are in Japanese; the license texts are in English.
 
 ### Turn away bots on your own site
 
