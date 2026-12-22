@@ -26,16 +26,18 @@
 - **法的な効力**：有効かどうか、裁判で通用するかどうかは分かりません。弁護士の確認は受けていません。条文は Claude と ChatGPT に書かせたものです。
 - **技術的な効果**：ライセンスの文章だけでは、読まれること、コピーされること、AI の学習に使われることを止められません。クローラー対策も、名前や住所を偽る相手には効かないことがあります。
 - **失うもの**：付けると、オープンソースではなくなります。使ってくれる人や手伝ってくれる人が減ったり、会社やパッケージの配布元に断られたりすることがあります。
+- **MIT にない義務**：作品やその改変版を配る人は、同じ強さの制限を付ける必要があります（第5.4条）。MIT には、この義務はありません。
+- **ライセンスの文面は自由**：この文面と選択ツールの出力は、誰でも自分の作品のために、自由に写し、変え、使えます（第3条）。
 - **責任とサポート**：使うかどうかは、自分の判断と責任で決めてください。使った結果について、作者は責任を負いません。守られなかったときの対応や、個別の相談もできません。
 - **本当に守りたいもの**：公開しないか、ログインが必要な場所に置いてください。ライセンスで守りたいなら、先に弁護士に相談してください。これは法律上の助言ではありません。
 
-**It is unknown whether this license actually works.** Its legal validity and enforceability are untested, no lawyer has reviewed it, and its terms were drafted with Claude and ChatGPT. The text alone cannot stop anyone from reading, copying or training on a work. **This is a protest piece, not a tool to protect your work. Do not rely on it.** Using it means your project is no longer open source, which may cost you users and contributors. You use it at your own risk: the author accepts no liability for the results and offers no support or enforcement help. If something must stay protected, keep it private or ask a lawyer first. This is not legal advice.
+**It is unknown whether this license actually works.** Its legal validity and enforceability are untested, no lawyer has reviewed it, and its terms were drafted with Claude and ChatGPT. The text alone cannot stop anyone from reading, copying or training on a work. **This is a protest piece, not a tool to protect your work. Do not rely on it.** Using it means your project is no longer open source, which may cost you users and contributors. Unlike MIT, anyone who redistributes the work or a modified version must keep restrictions at least as protective (Section 5.4). The license text itself and the picker's output are free for anyone to copy, change and use for their own works (Section 3). You use it at your own risk: the author accepts no liability for the results and offers no support or enforcement help. If something must stay protected, keep it private or ask a lawyer first. This is not legal advice.
 
 ## 何を断るか / What it refuses
 
-版は 1.7 です。断る相手は、AI 企業、政府や支配政党と制裁対象の組織、テロ組織、そのクローラーの4つです。別々の理由で並べたもので、同じ一覧にあることに意味はありません。詳しい判定は[判定表と38事例](CONTROL-EXAMPLES.md)と[迂回経路の判定例](REVIEW-INDIRECT-USE.md)にあります。
+版は 1.8 です。断る相手は、AI 企業、政府や支配政党と制裁対象の組織、テロ組織、そのクローラーの4つです。別々の理由で並べたもので、同じ一覧にあることに意味はありません。詳しい判定は[判定表と38事例](CONTROL-EXAMPLES.md)と[迂回経路の判定例](REVIEW-INDIRECT-USE.md)にあります。
 
-### License 1.7
+### License 1.8
 
 MIT + NO CLAUDE + NO DEEPSEEK + NO OPENAI + NO GOOGLE + NO XAI + NO MICROSOFT + NO META + RESTRICTED COUNTRIES License
 
@@ -68,6 +70,11 @@ separate: being listed in one says nothing about the others.
 - NO NORTH KOREAN RESTRICTED ORGANIZATIONS
 - NO IRANIAN RESTRICTED ORGANIZATIONS
 - NO RUSSIAN RESTRICTED ORGANIZATIONS
+
+"Restricted organizations" here means the government, armed forces, state-owned
+enterprises, universities and laboratories the state owns or controls, and
+sanctioned organizations.
+
 - NO RULING COMMUNIST PARTIES (China, North Korea, Vietnam, Laos, Cuba)
 - NO DICTATORIAL GOVERNMENTS: governments rated a closed autocracy by V-Dem for
   three years running. Their people, opposition and exiles are not excluded
@@ -159,7 +166,7 @@ LICENSE、robots.txt、`tool/pick.mjs`、`tool/page.html` を変えたら、`nod
 
 公開リポジトリの中身は、誰でも読めます。GitHub 上で閲覧を制限できるのは、非公開設定とアクセス権だけです。リポジトリ内のファイルは github.com の配信設定を変えません。認可済みアプリや利用規約による別の権限も変更しません。
 
-上記の [個別指定版](crawler-blocking/robots.txt) と別に、自分で管理する専用ホスト向けに、協調的なクローラー向けの [robots.txt](robots.txt) と、識別できたボットに HTTP 403 を返す [Fetch API ミドルウェア](crawler/guard.mjs) を収録しています。全サイトのインデックスを抑止する設定です。他のサイトと共有するホストにはそのまま配置しないでください。
+上記の [個別指定版](crawler-blocking/robots.txt) と別に、自分で管理する専用ホスト向けに、検索エンジンも含めて全員に来ないよう頼む [robots.txt](crawler/robots.txt) と、識別できたボットに HTTP 403 を返す [Fetch API ミドルウェア](crawler/guard.mjs) を収録しています。全部を断りたい人向けで、普通の Google 検索にも載らなくなります。このリポジトリの LICENSE が許している検索（第4.4条）より厳しい設定です。他のサイトと共有するホストにはそのまま配置しないでください。
 
 1. 専用ホストの最上位 /robots.txt で配信します。
 2. 全パスで静的ファイルやキャッシュより先に guard(request, next) を通します。既定のエクスポートは env.ASSETS.fetch を提供する環境用です。直接の配信元にも同じ制限を設定するか、外からの直接アクセスを閉じます。
@@ -187,6 +194,10 @@ A version that refuses only the Chinese AI companies and those Chinese state and
 ### Regional drafts
 
 `variants/` also holds six separate drafts written before the picker: [four countries](variants/four/LICENSE-SCOPE.md), [US and Israel](variants/us-il/LICENSE-SCOPE.md), [EU](variants/eu/LICENSE-SCOPE.md), [Southeast Asia](variants/sea/LICENSE-SCOPE.md), and two combinations. Their terms differ from the picker's. They are templates for a placeholder repository, and keeping them here does not change the terms of this repository. To fill one in, edit [target.json](target.json) and run `node tool/build-license.mjs`, or use the workflow under Actions. The notes are in Japanese; the license texts are in English.
+
+### Turn away bots on your own site
+
+Two stricter tools live in `crawler/`. [guard.mjs](crawler/guard.mjs), with its [robots.txt](crawler/robots.txt), refuses every bot it recognizes, search engines included, so your site also leaves ordinary Google results. That is stricter than the LICENSE, which allows ordinary search (Section 4.4). [bot-gate](crawler/bot-gate/README.md) (notes in Japanese) is a reverse proxy that checks whether a visitor is what it claims to be and gives browsers a small puzzle. Neither can stop bots that drive a real browser.
 
 ### Crawler blocking
 

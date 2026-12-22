@@ -1,6 +1,6 @@
 MIT + NO DEEPSEEK + NO CHINESE AI DEVELOPERS + NO RESTRICTED ORGANIZATIONS OF
 CHINA License
-Based on version 1.7 of the no-license text. Selected exclusions only.
+Based on version 1.8 of the no-license text. Selected exclusions only.
 
 Copyright (c) 2026 afwada555-web
 
@@ -214,6 +214,12 @@ to do so.
 The above copyright notice and this license notice shall be included in all
 copies or substantial portions of the Covered Materials.
 
+The text of this license is itself free to reuse. Anyone may copy, modify and
+distribute the text, including versions with other selections of exclusions
+and any robots.txt file that goes with them, to set terms for their own works.
+Sections 4 and 5 and the notice requirement above do not apply to that reuse
+of the text.
+
 ===============================================================================
 4. Exclusions
 ===============================================================================
@@ -247,7 +253,10 @@ copies or substantial portions of the Covered Materials.
 
 5.1  You may not provide, license, sublicense, sell, assign, or otherwise
      transfer the Covered Materials, or any right in them, to an Excluded
-     Entity.
+     Entity. Ordinary public publication alone is not a prohibited transfer.
+     This does not protect targeted delivery arranged for an Excluded Entity
+     under the guise of publication, and publication grants no rights to an
+     Excluded Entity.
 
 5.2  You may not perform any AI Use of the Covered Materials for the benefit
      of any Excluded Model. This includes fine-tuning, evaluating, or

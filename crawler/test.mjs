@@ -18,7 +18,7 @@ for (const ua of blocked) {
   }
 }
 assert.equal(await (await run('GPTBot','/robots.txt')).text(),
-  readFileSync(new URL('../robots.txt', import.meta.url), 'utf8'));
+  readFileSync(new URL('./robots.txt', import.meta.url), 'utf8'));
 assert.equal(count, 0);
 const result = await run('Mozilla/5.0 Safari/605.1');
 assert.equal(await result.text(), 'ok');

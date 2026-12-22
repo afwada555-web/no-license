@@ -9,7 +9,8 @@
 半導体に NO。AI に NO。車にも NO。<br>
 ニュースが NO ばかり言うので、ライセンスにも言わせてみました。
 
-ソースコードにも国境が必要でした。
+ソースコードにも国境が必要でした。<br>
+線は、国が引いたものを借りました。
 
 ついでに、ボット対策にライセンスを作りました。<br>
 ボットは、ライセンスを読みません。<br>
@@ -61,6 +62,15 @@ MIT に NO をひとつ足すと、語呂がいい。もうひとつ足すと、
 | 2026年12月19日 | The Shop が、Anthropic だけを除外する [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc) を GitHub で公開。約2日で1万5,700スター（[GIGAZINE](https://gigazine.net/news/20261221-mit-no-claude-license/)） |
 | 2026年12月20日 | llm.asm や OpenAgents などが MITNC-1.0 に切り替えたと報道（[OfficeChai](https://officechai.com/ai/mit-no-claude-license-crosses-3900-github-stars-as-projects-begin-banning-anthropic-from-their-code/)） |
 
+### イラン戦争
+
+| 時期 | 出来事 |
+|---|---|
+| 2026年2月28日 | 米国とイスラエルがイランへの攻撃を開始（[米国議会調査局](https://www.congress.gov/crs-product/R48887)） |
+| 2026年3月 | 米軍がこの攻撃で Claude を使ったと、複数の報道機関が関係者の話として報道（[CBS News](https://www.cbsnews.com/news/anthropic-claude-ai-iran-war-u-s)） |
+| 2026年4月〜8月 | 4月に停戦し、6月に終結に向けた覚書に署名。その後戦闘が再開し、覚書は8月に失効（[米国議会調査局](https://www.congress.gov/crs-product/R48887)） |
+| 2026年12月 | 戦闘が続く。17日、イランがホルムズ海峡でタンカー8隻を攻撃したと報道（[外交問題評議会](https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran)） |
+
 ### 自動車
 
 | 時期 | 出来事 |
@@ -87,7 +97,8 @@ MIT に NO をひとつ足すと、語呂がいい。もうひとつ足すと、
 NO to chips. NO to AI. NO to cars, too.<br>
 The news kept saying NO, so we let a license say it.
 
-Source code needed borders, too.
+Source code needed borders, too.<br>
+We borrowed the lines that countries had already drawn.
 
 While we were at it, we wrote a license to keep the bots out.<br>
 Bots do not read licenses.<br>
@@ -138,6 +149,15 @@ Whether it works is unknown.
 | December 18, 2026 | Anthropic says it will restrict research on pretraining large language models, starting with its next Opus model ([Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)) |
 | December 19, 2026 | The Shop publishes the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc), which excludes only Anthropic. It gets 15,700 stars in about two days ([GIGAZINE](https://gigazine.net/news/20261221-mit-no-claude-license/), in Japanese) |
 | December 20, 2026 | Projects including llm.asm and OpenAgents are reported to have switched to MITNC-1.0 ([OfficeChai](https://officechai.com/ai/mit-no-claude-license-crosses-3900-github-stars-as-projects-begin-banning-anthropic-from-their-code/)) |
+
+### The Iran war
+
+| When | What happened |
+|---|---|
+| February 28, 2026 | The United States and Israel begin striking Iran ([Congressional Research Service](https://www.congress.gov/crs-product/R48887)) |
+| March 2026 | News outlets, citing people familiar with the matter, report that the U.S. military used Claude in the strikes ([CBS News](https://www.cbsnews.com/news/anthropic-claude-ai-iran-war-u-s)) |
+| April to August 2026 | A ceasefire is agreed in April and a memorandum to end the conflict is signed in June. Fighting resumes, and the memorandum expires in August ([Congressional Research Service](https://www.congress.gov/crs-product/R48887)) |
+| December 2026 | Fighting continues. On December 17, Iran is reported to have struck eight tankers in the Strait of Hormuz ([Council on Foreign Relations](https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran)) |
 
 ### Cars
 
