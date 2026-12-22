@@ -47,7 +47,9 @@ MIT に NO をひとつ足すと、語呂がいい。もうひとつ足すと、
 | 2026年6月 | 米国政府の指示で Fable 5 と Mythos 5 の提供を停止（[Anthropic](https://www.anthropic.com/news/fable-mythos-access)）。規制は同月30日に解除（[Anthropic](https://www.anthropic.com/news/redeploying-fable-5)） |
 | 2026年9月 | 連邦控訴裁が、国防総省による指定の1つを支持（[Nextgov](https://www.nextgov.com/acquisition/2026/09/anthropic-lawsuit-supply-chain-risk/416255/)） |
 | 2026年11月 | 対象外の地域から過半数を所有または支配される組織の利用を制限する、新しいポリシーが発効（[Anthropic](https://www.anthropic.com/supported-countries)） |
-| 2026年12月 | 次の Opus モデルから、大規模言語モデルの事前学習の研究を制限すると発表（[Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)） |
+| 2026年12月18日 | 次の Opus モデルから、大規模言語モデルの事前学習の研究を制限すると発表（[Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)） |
+| 2026年12月19日 | The Shop が、Anthropic だけを除外する [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc) を GitHub で公開。約2日で1万5,700スター（[GIGAZINE](https://gigazine.net/news/20261221-mit-no-claude-license/)） |
+| 2026年12月20日 | llm.asm や OpenAgents などが MITNC-1.0 に切り替えたと報道（[OfficeChai](https://officechai.com/ai/mit-no-claude-license-crosses-3900-github-stars-as-projects-begin-banning-anthropic-from-their-code/)） |
 
 ### 自動車
 
