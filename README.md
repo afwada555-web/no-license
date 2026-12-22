@@ -4,18 +4,17 @@
 >
 > Open source is open even to terrorists. So we tried shutting everyone out.
 
-名前は MIT で始まりますが、オープンソースではありません。
+会社も国も、線を引いて誰かを締め出しています。<br>
+ライセンスでも、やってみました。冗談のかたちをした抗議です。
 
-これは、冗談のかたちをした抗議です。<br>
-会社も国も、線を引いて誰かを締め出しています。同じことをライセンスでやると、こうなります。
+断るのは、組織と、その立場で動く人です。国籍や民族、宗教を理由に、人を断ることはありません。<br>
+選択ツールには、日本もあります。
 
-とくに、[半導体や AI の規制のニュース](MOTIVATION.md)、[Anthropic の利用制限](https://www.anthropic.com/news/expanding-safeguards-ai-research)、[MIT + NO CLAUDE License](https://github.com/the-shop/mitnc) にインスパイアされました。
+きっかけは、半導体と AI の規制のニュース、[Anthropic の利用制限](https://www.anthropic.com/news/expanding-safeguards-ai-research)、そして [MIT + NO CLAUDE License](https://github.com/the-shop/mitnc)。名前は語呂とノリで付けました。MIT で始まりますが、オープンソースではありません。
 
-*A protest in the form of a joke. Companies and countries keep drawing lines to shut people out. This is what it looks like when a license does the same. Inspired by the news on chip and AI restrictions, Anthropic's usage limits, and the MIT + NO CLAUDE License.*
+*Companies and countries keep drawing lines to shut people out. So we tried it with a license: a protest in the form of a joke. It refuses organizations and those acting for them. It never refuses a person for their nationality, ethnicity or religion. The picker includes Japan, too. Inspired by the news on chip and AI restrictions, Anthropic's usage limits, and the MIT + NO CLAUDE License. Despite the name, this is not open source.*
 
-特定の国の人や文化を批判するものではありません。国籍や民族、宗教を理由に人を断ることもありません。
-
-別名は **Clopen License**（開いていて、同時に閉じている）。語呂とノリで作りました。見ていたニュースは [MOTIVATION.md](MOTIVATION.md) にあります。
+別名は **Clopen License**（開いていて、同時に閉じている）。見ていたニュースは [MOTIVATION.md](MOTIVATION.md) にあります。
 
 ## 実際に機能するかは不明です
 
@@ -32,7 +31,10 @@ MIT + NO CLAUDE + NO DEEPSEEK + NO OPENAI + NO GOOGLE + NO XAI + NO MICROSOFT + 
 Copyright (c) 2026 afwada555-web
 
 This project is distributed under a custom source-available license with
-MIT-style permissions, subject to the following exclusions:
+MIT-style permissions, subject to the following exclusions. The groups below are
+separate: being listed in one says nothing about the others.
+
+**AI companies**
 
 - NO ANTHROPIC / CLAUDE
 - NO OPENAI / CHATGPT
@@ -48,6 +50,9 @@ MIT-style permissions, subject to the following exclusions:
   ByteDance (Doubao / Seed), Huawei (Pangu), Xiaomi (MiMo), and others
 - NO USE WITH THEIR MODELS, open-weight releases and derivatives included
   (no training, fine-tuning, distillation, or evaluation)
+
+**Governments, ruling parties and sanctioned organizations**
+
 - NO CHINESE RESTRICTED ORGANIZATIONS
 - NO NORTH KOREAN RESTRICTED ORGANIZATIONS
 - NO IRANIAN RESTRICTED ORGANIZATIONS
@@ -55,8 +60,14 @@ MIT-style permissions, subject to the following exclusions:
 - NO RULING COMMUNIST PARTIES (China, North Korea, Vietnam, Laos, Cuba)
 - NO DICTATORIAL GOVERNMENTS: governments rated a closed autocracy by V-Dem for
   three years running. Their people, opposition and exiles are not excluded
+
+**Terrorist organizations**
+
 - NO TERRORIST ORGANIZATIONS, whatever their religion or ideology, including ISIL
   and Al-Qaida. Religion alone never excludes anyone
+
+**Crawlers**
+
 - NO CRAWLING by the crawlers in Appendix C, or any other crawler they operate
 
 The [root LICENSE](LICENSE) covers affiliates, successors and entities
