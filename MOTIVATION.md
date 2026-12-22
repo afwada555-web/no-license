@@ -7,6 +7,9 @@
 半導体に NO。AI に NO。車にも NO。<br>
 ニュースが NO ばかり言うので、ライセンスにも言わせてみました。
 
+元ネタは、[MIT + NO CLAUDE License](https://github.com/the-shop/mitnc) です。<br>
+NO がひとつでは、足りませんでした。
+
 MIT に NO をひとつ足すと、語呂がいい。もうひとつ足すと、もっといい。<br>
 止まらなくなった結果が、こちらです。
 
