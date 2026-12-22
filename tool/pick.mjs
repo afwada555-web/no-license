@@ -15,7 +15,7 @@ export const ITEMS = [
   {id: 'xai', group: 'ai', title: 'NO XAI', ja: 'xAI', sub: 'Grok, X'},
   {id: 'microsoft', group: 'ai', title: 'NO MICROSOFT', ja: 'Microsoft', sub: 'Copilot, GitHub'},
   {id: 'meta', group: 'ai', title: 'NO META', ja: 'Meta', sub: 'Llama'},
-  {id: 'china-ai', group: 'ai', title: 'NO CHINESE AI DEVELOPERS', ja: '中国のAI企業すべて', sub: 'DeepSeek, Qwen, Kimi ほか'},
+  {id: 'china-ai', group: 'ai', title: 'NO CHINESE AI DEVELOPERS', ja: '中国のAI企業（指定24社）', sub: 'DeepSeek, Qwen, Kimi ほか'},
   {id: 'cn', group: 'org', title: 'CHINA', ja: '中国', sub: '政府・軍・国有企業・国立大学・制裁対象'},
   {id: 'kp', group: 'org', title: 'NORTH KOREA', ja: '北朝鮮', sub: '政府・軍・国有企業・国立大学・制裁対象'},
   {id: 'ir', group: 'org', title: 'IRAN', ja: 'イラン', sub: '政府・軍・国有企業・国立大学・制裁対象'},
@@ -251,8 +251,9 @@ entities that a Regional Organization controls.
       hosting or storage service that merely carries, displays or stores the Covered Materials for that licensee`;
     const p = s => wrap(s, '     ');
     span('4.4  For Google, xAI', '\n\n====', [
-      wrap(`${regions.length ? `Only for ${only}` : `For ${only} only`}, Sections 4.1 to 4.3 and
-        5.1 do not prohibit the following, provided that no AI Use results:${a.length ? '' : ' ' + own + '.'}`, '4.4  ', '     '),
+      wrap(`${regions.length ? `Only for ${only}` : `For ${only} only`}, Sections 4.1 to 4.3, 5.1,
+        5.3 and 5.6 do not prohibit the following, provided that no AI Use results. This paragraph prevails over
+        those Sections:${a.length ? '' : ' ' + own + '.'}`, '4.4  ', '     '),
       a.length && p(`(a) ${and(a)}, and showing the resulting ${shown}; and`),
       a.length && p(`(b) ${own}.`),
       has('microsoft') && p('Yes, this includes GitHub, which belongs to Microsoft and may host this license while being excluded by it.'),

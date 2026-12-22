@@ -35,9 +35,9 @@
 
 ## 何を断るか / What it refuses
 
-版は 1.8 です。断る相手は、AI 企業、政府や支配政党と制裁対象の組織、テロ組織、そのクローラーの4つです。別々の理由で並べたもので、同じ一覧にあることに意味はありません。詳しい判定は[判定表と38事例](CONTROL-EXAMPLES.md)と[迂回経路の判定例](REVIEW-INDIRECT-USE.md)にあります。
+版は 1.9 です。断る相手は、AI 企業、政府や支配政党と制裁対象の組織、テロ組織、そのクローラーの4つです。別々の理由で並べたもので、同じ一覧にあることに意味はありません。詳しい判定は[判定表と38事例](CONTROL-EXAMPLES.md)と[迂回経路の判定例](REVIEW-INDIRECT-USE.md)にあります。
 
-### License 1.8
+### License 1.9
 
 MIT + NO CLAUDE + NO DEEPSEEK + NO OPENAI + NO GOOGLE + NO XAI + NO MICROSOFT + NO META + RESTRICTED COUNTRIES License
 
@@ -116,7 +116,7 @@ This repository keeps only the current version of each license. Rights already g
 
 LICENSE、robots.txt、`tool/pick.mjs`、`tool/page.html` を変えたら、`node tool/build-page.mjs` で画面を作り直し、`node tool/test-pick.mjs` で確かめてください。
 
-中国の AI 企業（DeepSeek を含む）と、中国の政府、軍、国有企業、国が所有・支配する大学や研究所、制裁対象の組織を断る版は、[英語の正文](variants/china/LICENSE)と[日本語の参考訳](variants/china/LICENSE.ja.txt)を並べて置いています。条文は、選択ツールで「中国のAI企業すべて」と「中国」を選んだものと同じです。
+別表Aで指定した中国の AI 企業24社（DeepSeek を含む）と、中国の政府、軍、国有企業、国が所有・支配する大学や研究所、制裁対象の組織を断る版は、[英語の正文](variants/china/LICENSE)と[日本語の参考訳](variants/china/LICENSE.ja.txt)を並べて置いています。条文は、選択ツールで「中国のAI企業（指定24社）」と「中国」を選んだものと同じです。
 
 ### 対象リポジトリの設定
 
@@ -139,7 +139,7 @@ LICENSE、robots.txt、`tool/pick.mjs`、`tool/page.html` を変えたら、`nod
 
 このリポジトリ自体の配布条件は [ルートの LICENSE](LICENSE) を参照してください。以下は別途採用するための文案です。
 
-選択ツールより先に作った、別の文案です。条件も選択ツールのものとは違い、選べる組み合わせは下の6つだけです。リポジトリの一部（例では README.md の自作部分）だけに付けます。各版は独立した英文案で、対象は仮の `your-name/your-repository` にしてあります。使うときは、上の「対象リポジトリの設定」で自分のものに置き換えてください。ここに置いてあるだけで、このリポジトリの配布条件が変わることはありません。標準 MIT とは異なるソース公開型の条件です。
+選択ツールより先に作った、別の文案です。条件も選択ツールのものとは違い、選べる組み合わせは下の6つだけです。AI の扱いは、こちらのほうが厳しくなります。本体は、AI に読ませる、要約させる、翻訳させるだけなら「AI利用」に含めません（除外サービスへの入力は第5.3条の範囲で制限します）。地域別の版は、対象の AI への入力、要約、翻訳、検索用の取り込みも禁じます。リポジトリの一部（例では README.md の自作部分）だけに付けます。各版は独立した英文案で、対象は仮の `your-name/your-repository` にしてあります。使うときは、上の「対象リポジトリの設定」で自分のものに置き換えてください。ここに置いてあるだけで、このリポジトリの配布条件が変わることはありません。標準 MIT とは異なるソース公開型の条件です。
 
 | 版 | 対象国・地域 | 英文全文 | 適用範囲 |
 |---|---|---|---|
@@ -189,11 +189,11 @@ Choosing a country or region such as the United States or Japan refuses the comp
 
 Choose nothing (`--pick none`) and you get the plain MIT License.
 
-A version that refuses only the Chinese AI companies and those Chinese state and sanctioned organizations is kept [in English](variants/china/LICENSE), with a [Japanese reference translation](variants/china/LICENSE.ja.txt).
+A version that refuses only the 24 Chinese AI companies named in Appendix A and those Chinese state and sanctioned organizations is kept [in English](variants/china/LICENSE), with a [Japanese reference translation](variants/china/LICENSE.ja.txt).
 
 ### Regional drafts
 
-`variants/` also holds six separate drafts written before the picker: [four countries](variants/four/LICENSE-SCOPE.md), [US and Israel](variants/us-il/LICENSE-SCOPE.md), [EU](variants/eu/LICENSE-SCOPE.md), [Southeast Asia](variants/sea/LICENSE-SCOPE.md), and two combinations. Their terms differ from the picker's. They are templates for a placeholder repository, and keeping them here does not change the terms of this repository. To fill one in, edit [target.json](target.json) and run `node tool/build-license.mjs`, or use the workflow under Actions. The notes are in Japanese; the license texts are in English.
+`variants/` also holds six separate drafts written before the picker: [four countries](variants/four/LICENSE-SCOPE.md), [US and Israel](variants/us-il/LICENSE-SCOPE.md), [EU](variants/eu/LICENSE-SCOPE.md), [Southeast Asia](variants/sea/LICENSE-SCOPE.md), and two combinations. Their terms differ from the picker's and are stricter about AI: they also forbid giving the work to a covered AI system to summarize, translate or index. The root LICENSE does not count reading, summarizing or translating as AI Use, though Section 5.3 limits what may be sent to an excluded service. They are templates for a placeholder repository, and keeping them here does not change the terms of this repository. To fill one in, edit [target.json](target.json) and run `node tool/build-license.mjs`, or use the workflow under Actions. The notes are in Japanese; the license texts are in English.
 
 ### Turn away bots on your own site
 

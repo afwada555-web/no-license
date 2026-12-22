@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath, pathToFileURL} from 'node:url';
+import {pickLicense, ROOT_IDS} from './pick.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const VARIANTS = ['root', 'four', 'us-il', 'eu', 'sea', 'four-sea', 'us-il-sea'];
@@ -61,8 +62,8 @@ export function build(c) {
   check(c);
   if (c.variant === 'root') {
     const text = fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8');
-    return {name: 'LICENSE', text: swap(text, 'Copyright (c) 2026 afwada555-web',
-      `Copyright (c) ${c.year} ${c.holder}`)};
+    // The same route as the picker, so both tools give the same text.
+    return {name: 'LICENSE', text: pickLicense(text, {include: ROOT_IDS, holder: c.holder, year: c.year})};
   }
   const {text: source, version} = newest(c.variant);
   const oldId = source.match(/^SPDX-License-Identifier: (\S+)$/m)[1];

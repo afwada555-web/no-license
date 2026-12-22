@@ -79,7 +79,7 @@ const group = g => ITEMS.filter(i => i.group === g).map(i => i.id);
 const PRESETS = [['本体と同じ', ROOT_IDS, 'Same as this repository'], ['AI企業だけ', group('ai'), 'AI companies only'], ['地域だけ全部', group('region'), 'All regions'], ['全員お断り', IDS, 'Refuse everyone'], ['誰も断らない', [], 'Refuse no one']];
 const STATE = 'Government, military, state-owned companies, state universities, sanctioned';
 const EN = {anthropic: ['Anthropic', 'Claude'], deepseek: ['DeepSeek', 'DeepSeek'], openai: ['OpenAI', 'ChatGPT, GPT'], google: ['Google', 'Gemini'], xai: ['xAI', 'Grok, X'],
-  microsoft: ['Microsoft', 'Copilot, GitHub'], meta: ['Meta', 'Llama'], 'china-ai': ['All Chinese AI companies', 'DeepSeek, Qwen, Kimi and others'],
+  microsoft: ['Microsoft', 'Copilot, GitHub'], meta: ['Meta', 'Llama'], 'china-ai': ['Chinese AI companies (24 named)', 'DeepSeek, Qwen, Kimi and others'],
   cn: ['China', STATE], kp: ['North Korea', STATE], ir: ['Iran', STATE], ru: ['Russia', STATE],
   communist: ['Ruling communist parties', 'China, North Korea, Vietnam, Laos, Cuba'], dictators: ['Dictatorial governments', 'Rated a closed autocracy by V-Dem three years running'],
   terrorists: ['Terrorist organizations', 'Whatever their religion or ideology'], us: ['United States', 'Including GitHub and Apple'], ca: ['Canada', ''], eu: ['EU', '27 countries and the EU institutions'],
@@ -107,6 +107,13 @@ function words() {
   $('lang').textContent = L('English', '日本語'); $('lang').lang = L('en', 'ja');
 }
 
+// Says only what Section 4.4 of the chosen license really allows.
+function allowed() {
+  const has = i => state.pick.includes(i), search = has('google') || has('microsoft');
+  return L(`${search ? '普通の検索に載ること、' : ''}${has('meta') ? 'リンクのプレビュー、' : ''}ブラウザで見ること、保管サービスに置くことは、第4.4条で許可しています。`,
+    `Section 4.4 allows ${search ? 'ordinary search results, ' : ''}${has('meta') ? 'link previews, ' : ''}viewing in a browser and ordinary hosting or storage.`);
+}
+
 function draw() {
   for (const id of IDS) $('p-' + id).checked = state.pick.includes(id);
   if ($('holder').value !== state.holder) $('holder').value = state.holder;
@@ -128,13 +135,13 @@ function draw() {
   } catch (e) { err = L(e.message, 'Check the copyright holder (one line, up to 100 characters) and the year (four digits).'); }
   $('err').textContent = err; $('out').textContent = text; $('out').hidden = !text; $('copy').disabled = !text;
   $('hint').textContent = tab === 'L' && !state.holder.trim() ? L('著作権者名がまだ「YOUR NAME」です。使う前に入れてください。', 'The copyright holder is still "YOUR NAME". Fill it in before use.')
-    : tab === 'L' && ITEMS.some(i => i.group === 'region' && state.pick.includes(i.id)) ? L('断る地域の会社でも、普通の検索、ブラウザ、GitHub などの置き場所としては使えます（第4.4条）。地域の外にある親会社は断りません。', 'Companies in a refused region may still serve as ordinary search, a browser or a host such as GitHub (Section 4.4). A parent company outside the region is not refused.')
-    : tab === 'L' && ['google', 'xai', 'microsoft', 'meta'].some(i => state.pick.includes(i)) ? L('普通の検索に載ること、ブラウザで見ること、GitHub などに置くことは、第4.4条で許可しています。', 'Section 4.4 allows ordinary search results, viewing in a browser and hosting on services such as GitHub.') : '';
+    : tab === 'L' && ITEMS.some(i => i.group === 'region' && state.pick.includes(i.id)) ? L('断る地域の会社でも、普通の検索、ブラウザ、GitHub などの置き場所としては使えます（第4.4条）。地域の外にある親会社は、ほかの除外に当たらないかぎり断りません。', 'Companies in a refused region may still serve as ordinary search, a browser or a host such as GitHub (Section 4.4). A parent company outside the region is not refused unless another exclusion covers it.')
+    : tab === 'L' && ['google', 'xai', 'microsoft', 'meta'].some(i => state.pick.includes(i)) ? allowed() : '';
   try { localStorage.setItem('pick', JSON.stringify(state)); } catch {}
 }
 const load = s => { if (s && Array.isArray(s.pick)) state = {pick: complete(s.pick), holder: String(s.holder ?? ''), year: String(s.year ?? state.year)}; };
 document.addEventListener('change', e => { if (e.target.id.startsWith('p-')) {
-  // Taking DeepSeek off also takes "all Chinese AI companies" off; putting that on puts DeepSeek on.
+  // Taking DeepSeek off also takes "Chinese AI companies" off; putting that on puts DeepSeek on.
   if (e.target.id === 'p-deepseek' && !e.target.checked) $('p-china-ai').checked = false;
   state.pick = complete(IDS.filter(i => $('p-' + i).checked)); draw();
 } });

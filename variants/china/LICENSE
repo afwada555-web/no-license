@@ -1,6 +1,6 @@
 MIT + NO DEEPSEEK + NO CHINESE AI DEVELOPERS + NO RESTRICTED ORGANIZATIONS OF
 CHINA License
-Based on version 1.8 of the no-license text. Selected exclusions only.
+Based on version 1.9 of the no-license text. Selected exclusions only.
 
 Copyright (c) 2026 afwada555-web
 
@@ -167,6 +167,11 @@ Appendix C, together with any successors or renamed versions of them.
 pre-train, post-train, fine-tune, apply reinforcement learning to, distill,
 evaluate, benchmark, align, or otherwise develop or improve any machine
 learning model, or to build any dataset intended for such purposes.
+Running a model only to read, summarize, translate, search or answer questions
+about the Covered Materials is not AI Use, whether the model runs locally or as
+a service, unless the input or output is then used for a purpose listed above.
+Section 5.3 still applies to input to an Excluded Service, and Section 4.1
+still applies to anything an Excluded Entity does.
 
 ===============================================================================
 2. Natural Persons
@@ -340,9 +345,9 @@ English text, the English text prevails.
 Appendix A. Named Developers
 ===============================================================================
 
-This list is illustrative and not exhaustive. Each entry includes the
-organization's Affiliates. The definitions in Section 1 apply whether or not
-an organization appears here.
+This list is complete for the term "Named Developer". Each entry includes the
+organization's Affiliates. An organization that is not listed is not a Named
+Developer, but it may still be excluded under another definition in Section 1.
 
 Chinese AI developers
   - DeepSeek (Hangzhou DeepSeek Artificial Intelligence Basic Technology

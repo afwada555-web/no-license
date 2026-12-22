@@ -1,5 +1,5 @@
 // node tool/test-pick.mjs          small and near-complete choices (1 second)
-// node tool/test-pick.mjs --all    every combination of the root exclusions, each also with
+// node tool/test-pick.mjs --all    73,728 choices, not all 2^28: every combination of the root exclusions, each also with
 //                                   some regions, and every combination of regions (about 90 seconds)
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

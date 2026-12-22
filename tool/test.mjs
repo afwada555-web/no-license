@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {build, VARIANTS} from './build-license.mjs';
+import {pickLicense, ROOT_IDS} from './pick.mjs';
 const base = JSON.parse(fs.readFileSync(new URL('../target.json', import.meta.url)));
 const mine = {repository: 'alice/my_app', holder: 'Alice $& Co', year: 2027, files: ['README.md', 'docs/guide.md'],
   exclude: ['Appendix B'], rightsConfirmed: true};
@@ -25,6 +26,8 @@ for (const variant of VARIANTS) {
   const rest = s => s.slice(s.indexOf('\n2. '));
   assert.equal(rest(r.text), rest(o.text), variant);
 }
+assert.equal(build({...mine, variant: 'root'}).text, pickLicense(fs.readFileSync(new URL('../LICENSE', import.meta.url), 'utf8'),
+  {include: ROOT_IDS, holder: mine.holder, year: mine.year}), 'both tools must give the same root license');
 for (const bad of [{repository: ''}, {repository: 'x/../y'}, {repository: 'a/..'}, {holder: 'a\nb'}, {variant: 'japan'},
   {files: []}, {rightsConfirmed: false}, {rightsConfirmed: 'true'}])
   assert.throws(() => build({...mine, variant: 'four', ...bad}), JSON.stringify(bad));
