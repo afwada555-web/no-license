@@ -33,13 +33,14 @@ fieldset{border:0;margin:0 0 18px;padding:0}legend{padding:0 0 8px;font-weight:7
 @media(max-width:420px){.plates{grid-template-columns:1fr 1fr}.plates label{padding-right:38px}.plates i{right:8px}}
 </style>
 <section id="wall" class="band"><div class="in">
-<h1>誰をお断りしますか</h1>
-<p class="lead">締め出したい相手の札を押してください。選んだ除外だけを入れたライセンスを作ります。</p>
+<div class="row" style="justify-content:flex-end;margin-bottom:8px"><button id="lang" type="button"></button></div>
+<h1 data-en="Who would you like to refuse?">誰をお断りしますか</h1>
+<p class="lead" data-en="Choose the plates you want to shut out. You get a license with only those exclusions.">締め出したい相手の札を押してください。選んだ除外だけを入れたライセンスを作ります。</p>
 <div class="row" id="presets"></div>
-<fieldset><legend>AIを作る会社</legend><div class="plates" id="ai"></div></fieldset>
-<fieldset><legend>特定の組織だけ</legend><div class="plates" id="org"></div></fieldset>
-<fieldset style="margin:0"><legend>国や地域をまるごと（そこにある政府、会社、大学など全部）</legend><p style="margin-bottom:10px;font-weight:700">冗談のかたちをした抗議です。ここに並ぶ国や地域は、どれも同じ条件です。もちろん、日本もあります。<br><span lang="en">A protest in the form of a joke. Every country and region here gets the same terms, Japan included. No person is refused for their nationality.</span></p><div class="plates" id="region"></div></fieldset>
-<p style="margin-top:14px">どれを選んでも、個人を国籍や住んでいる場所で断ることはありません。</p>
+<fieldset><legend data-en="Companies that make AI">AIを作る会社</legend><div class="plates" id="ai"></div></fieldset>
+<fieldset><legend data-en="Specific organizations only">特定の組織だけ</legend><div class="plates" id="org"></div></fieldset>
+<fieldset style="margin:0"><legend data-en="Whole countries and regions (every government body, company and university there)">国や地域をまるごと（そこにある政府、会社、大学など全部）</legend><p style="margin-bottom:10px;font-weight:700">冗談のかたちをした抗議です。ここに並ぶ国や地域は、どれも同じ条件です。もちろん、日本もあります。<br><span lang="en">A protest in the form of a joke. Every country and region here gets the same terms, Japan included. No person is refused for their nationality.</span></p><div class="plates" id="region"></div></fieldset>
+<p style="margin-top:14px" data-en="Whatever you choose, no person is refused for their nationality or where they live.">どれを選んでも、個人を国籍や住んでいる場所で断ることはありません。</p>
 </div></section>
 <style>
 #say{background:var(--red);color:#fff}#say.band{padding-block:20px}
@@ -57,17 +58,17 @@ pre{margin:0;max-height:60vh;overflow:auto;padding:16px;background:var(--paper);
 </style>
 <section id="say" class="band" aria-live="polite"><div class="in"><p id="name"></p><p id="sayText"></p></div></section>
 <section id="make" class="band"><div class="in">
-<div class="top"><label>著作権者名<input id="holder" autocomplete="name" placeholder="あなたの名前" maxlength="100"></label><label>年<input id="year" inputmode="numeric" maxlength="4"></label></div>
+<div class="top"><label><span data-en="Copyright holder">著作権者名</span><input id="holder" autocomplete="name" placeholder="あなたの名前" maxlength="100"></label><label><span data-en="Year">年</span><input id="year" inputmode="numeric" maxlength="4"></label></div>
 <p style="margin-bottom:14px;padding:12px 14px;border:2px solid var(--red);border-radius:8px"><strong>これは抗議の作品で、作品を守る道具ではありません。</strong>実際に効くかは不明です。使った結果の責任は負えません。<br><span lang="en">A protest piece, not protection. It may not work. Use it at your own risk.</span></p>
-<div class="bar"><button id="tabL" aria-pressed="true">LICENSE</button><button id="tabR" aria-pressed="false">robots.txt</button><button id="copy">コピー</button></div>
+<div class="bar"><button id="tabL" aria-pressed="true">LICENSE</button><button id="tabR" aria-pressed="false">robots.txt</button><button id="copy" data-en="Copy">コピー</button></div>
 <p id="err" role="alert"></p><pre id="out" tabindex="0"></pre><p id="hint"></p>
 </div></section>
-<section id="next" class="band"><div class="in"><h2>使い方</h2><ol>
-<li>LICENSE をコピーし、自分のリポジトリの一番上に「LICENSE」という名前で置きます。</li>
-<li>robots.txt は、自分のサイトの一番上に置きます。GitHub の上では効きません。</li>
-<li>他人が書いた部分には使えません。自分が権利を持つものだけに付けてください。</li>
-<li>前に別の条件で配ったものは、後から取り消せません。</li></ol>
-<p style="margin-top:12px"><strong>このライセンスが実際に機能するかは不明です。</strong>法的な有効性は未検証で、弁護士の確認も受けていません。大事なものに使う前に、専門家に相談してください。</p></div></section>
+<section id="next" class="band"><div class="in"><h2 data-en="How to use it">使い方</h2><ol>
+<li data-en="Copy the LICENSE and save it as LICENSE at the top of your repository.">LICENSE をコピーし、自分のリポジトリの一番上に「LICENSE」という名前で置きます。</li>
+<li data-en="Put robots.txt at the top of your own site. It has no effect on GitHub.">robots.txt は、自分のサイトの一番上に置きます。GitHub の上では効きません。</li>
+<li data-en="Use it only for work whose rights you hold, not for parts other people wrote.">他人が書いた部分には使えません。自分が権利を持つものだけに付けてください。</li>
+<li data-en="Anything you already released under other terms cannot be taken back.">前に別の条件で配ったものは、後から取り消せません。</li></ol>
+<p style="margin-top:12px" data-en="It is unknown whether this license actually works. Its legal validity is untested and no lawyer has reviewed it. Ask one before using it for anything important."><strong>このライセンスが実際に機能するかは不明です。</strong>法的な有効性は未検証で、弁護士の確認も受けていません。大事なものに使う前に、専門家に相談してください。</p></div></section>
 <script type="module">
 {
 /*PICK*/
@@ -75,12 +76,36 @@ const LICENSE = /*LICENSE*/;
 const ROBOTS = /*ROBOTS*/;
 const $ = id => document.getElementById(id);
 const group = g => ITEMS.filter(i => i.group === g).map(i => i.id);
-const PRESETS = [['本体と同じ', ROOT_IDS], ['AI企業だけ', group('ai')], ['地域だけ全部', group('region')], ['全員お断り', IDS], ['誰も断らない', []]];
+const PRESETS = [['本体と同じ', ROOT_IDS, 'Same as this repository'], ['AI企業だけ', group('ai'), 'AI companies only'], ['地域だけ全部', group('region'), 'All regions'], ['全員お断り', IDS, 'Refuse everyone'], ['誰も断らない', [], 'Refuse no one']];
+const STATE = 'Government, military, state-owned companies, state universities, sanctioned';
+const EN = {anthropic: ['Anthropic', 'Claude'], deepseek: ['DeepSeek', 'DeepSeek'], openai: ['OpenAI', 'ChatGPT, GPT'], google: ['Google', 'Gemini'], xai: ['xAI', 'Grok, X'],
+  microsoft: ['Microsoft', 'Copilot, GitHub'], meta: ['Meta', 'Llama'], 'china-ai': ['All Chinese AI companies', 'DeepSeek, Qwen, Kimi and others'],
+  cn: ['China', STATE], kp: ['North Korea', STATE], ir: ['Iran', STATE], ru: ['Russia', STATE],
+  communist: ['Ruling communist parties', 'China, North Korea, Vietnam, Laos, Cuba'], dictators: ['Dictatorial governments', 'Rated a closed autocracy by V-Dem three years running'],
+  terrorists: ['Terrorist organizations', 'Whatever their religion or ideology'], us: ['United States', 'Including GitHub and Apple'], ca: ['Canada', ''], eu: ['EU', '27 countries and the EU institutions'],
+  uk: ['United Kingdom', ''], il: ['Israel', ''], jp: ['Japan', ''], kr: ['South Korea', ''], in: ['India', ''], sea: ['Southeast Asia', '11 countries'],
+  wa: ['Western Asia (Middle East)', 'As the UN defines it, Türkiye included'], af: ['Africa', 'As the UN defines it'], la: ['Latin America and the Caribbean', 'As the UN defines it'], oc: ['Oceania', 'As the UN defines it']};
+let lang = /^ja/i.test(navigator.language) ? 'ja' : 'en';
+const L = (ja, en) => lang === 'en' ? en : ja;
+const JA = new Map([...document.querySelectorAll('[data-en]')].map(e => [e, e.innerHTML]));
 let tab = 'L', state = {pick: ['openai', 'google'], holder: '', year: String(new Date().getFullYear())};
 
 for (const g of ['ai', 'org', 'region']) $(g).innerHTML = ITEMS.filter(i => i.group === g).map(i =>
-  `<label><input type="checkbox" id="p-${i.id}"><b>${i.ja}</b><small>${i.sub}</small><i></i></label>`).join('');
-$('presets').innerHTML = PRESETS.map(([n], k) => `<button id="preset${k}">${n}</button>`).join('');
+  `<label><input type="checkbox" id="p-${i.id}"><b></b><small></small><i></i></label>`).join('');
+$('presets').innerHTML = PRESETS.map((_, k) => `<button id="preset${k}"></button>`).join('');
+
+function words() {
+  document.documentElement.lang = lang;
+  document.title = L('お断りライセンス選び', 'Refusal license picker');
+  for (const [e, ja] of JA) if (lang === 'en') e.textContent = e.dataset.en; else e.innerHTML = ja;
+  for (const i of ITEMS) {
+    const box = $('p-' + i.id).parentElement;
+    box.querySelector('b').textContent = L(i.ja, EN[i.id][0]); box.querySelector('small').textContent = L(i.sub, EN[i.id][1]);
+  }
+  PRESETS.forEach(([ja, , en], k) => { $('preset' + k).textContent = L(ja, en); });
+  $('holder').placeholder = L('あなたの名前', 'Your name');
+  $('lang').textContent = L('English', '日本語'); $('lang').lang = L('en', 'ja');
+}
 
 function draw() {
   for (const id of IDS) $('p-' + id).checked = state.pick.includes(id);
@@ -88,9 +113,9 @@ function draw() {
   if ($('year').value !== state.year) $('year').value = state.year;
   const n = state.pick.length;
   $('say').className = 'band' + (n ? '' : ' open');
-  $('sayText').textContent = n === IDS.length ? '全員お断りです。それでも名前は MIT から始まります。'
-    : n ? `${n}件をお断り中。見た目は MIT ですが、「+」が付いた時点でオープンソースではありません。`
-    : '「+」が消えました。これだけが本物のオープンソースです。';
+  $('sayText').textContent = n === IDS.length ? L('全員お断りです。それでも名前は MIT から始まります。', 'Everyone is refused. The name still starts with MIT.')
+    : n ? L(`${n}件をお断り中。見た目は MIT ですが、「+」が付いた時点でオープンソースではありません。`, `Refusing ${n}. It looks like MIT, but once there is a "+" it is no longer open source.`)
+    : L('「+」が消えました。これだけが本物のオープンソースです。', 'The "+" is gone. This is the only one that is real open source.');
   $('tabL').setAttribute('aria-pressed', tab === 'L'); $('tabR').setAttribute('aria-pressed', tab === 'R');
   // The name is read from the license itself, so the two always agree.
   const title = pickLicense(LICENSE, {include: state.pick, holder: 'x', year: 2026})
@@ -100,11 +125,11 @@ function draw() {
   try {
     text = tab === 'R' ? pickRobots(ROBOTS, state.pick)
       : pickLicense(LICENSE, {include: state.pick, holder: state.holder.trim() || 'YOUR NAME', year: Number(state.year)});
-  } catch (e) { err = e.message; }
+  } catch (e) { err = L(e.message, 'Check the copyright holder (one line, up to 100 characters) and the year (four digits).'); }
   $('err').textContent = err; $('out').textContent = text; $('out').hidden = !text; $('copy').disabled = !text;
-  $('hint').textContent = tab === 'L' && !state.holder.trim() ? '著作権者名がまだ「YOUR NAME」です。使う前に入れてください。'
-    : tab === 'L' && ITEMS.some(i => i.group === 'region' && state.pick.includes(i.id)) ? '断る地域の会社でも、普通の検索、ブラウザ、GitHub などの置き場所としては使えます（第4.4条）。地域の外にある親会社は断りません。'
-    : tab === 'L' && ['google', 'xai', 'microsoft', 'meta'].some(i => state.pick.includes(i)) ? '普通の検索に載ること、ブラウザで見ること、GitHub などに置くことは、第4.4条で許可しています。' : '';
+  $('hint').textContent = tab === 'L' && !state.holder.trim() ? L('著作権者名がまだ「YOUR NAME」です。使う前に入れてください。', 'The copyright holder is still "YOUR NAME". Fill it in before use.')
+    : tab === 'L' && ITEMS.some(i => i.group === 'region' && state.pick.includes(i.id)) ? L('断る地域の会社でも、普通の検索、ブラウザ、GitHub などの置き場所としては使えます（第4.4条）。地域の外にある親会社は断りません。', 'Companies in a refused region may still serve as ordinary search, a browser or a host such as GitHub (Section 4.4). A parent company outside the region is not refused.')
+    : tab === 'L' && ['google', 'xai', 'microsoft', 'meta'].some(i => state.pick.includes(i)) ? L('普通の検索に載ること、ブラウザで見ること、GitHub などに置くことは、第4.4条で許可しています。', 'Section 4.4 allows ordinary search results, viewing in a browser and hosting on services such as GitHub.') : '';
   try { localStorage.setItem('pick', JSON.stringify(state)); } catch {}
 }
 const load = s => { if (s && Array.isArray(s.pick)) state = {pick: complete(s.pick), holder: String(s.holder ?? ''), year: String(s.year ?? state.year)}; };
@@ -113,17 +138,19 @@ document.addEventListener('change', e => { if (e.target.id.startsWith('p-')) {
   if (e.target.id === 'p-deepseek' && !e.target.checked) $('p-china-ai').checked = false;
   state.pick = complete(IDS.filter(i => $('p-' + i).checked)); draw();
 } });
+$('lang').addEventListener('click', () => { lang = L('en', 'ja'); try { localStorage.setItem('lang', lang); } catch {} words(); draw(); });
 $('holder').addEventListener('input', e => { state.holder = e.target.value; draw(); });
 $('year').addEventListener('input', e => { state.year = e.target.value; draw(); });
 PRESETS.forEach(([, ids], k) => $('preset' + k).addEventListener('click', () => { state.pick = [...ids]; draw(); }));
 $('tabL').addEventListener('click', () => { tab = 'L'; draw(); }); $('tabR').addEventListener('click', () => { tab = 'R'; draw(); });
 $('copy').addEventListener('click', async () => {
-  if (tab === 'L' && !state.holder.trim()) { $('err').textContent = 'コピーする前に、著作権者名を入れてください。'; $('holder').focus(); return; }
-  try { await navigator.clipboard.writeText($('out').textContent); $('copy').textContent = 'コピーしました'; }
-  catch { getSelection().selectAllChildren($('out')); $('copy').textContent = '選択しました。手動でコピーしてください'; }
-  setTimeout(() => { $('copy').textContent = 'コピー'; }, 2500);
+  if (tab === 'L' && !state.holder.trim()) { $('err').textContent = L('コピーする前に、著作権者名を入れてください。', 'Enter the copyright holder before copying.'); $('holder').focus(); return; }
+  try { await navigator.clipboard.writeText($('out').textContent); $('copy').textContent = L('コピーしました', 'Copied'); }
+  catch { getSelection().selectAllChildren($('out')); $('copy').textContent = L('選択しました。手動でコピーしてください', 'Selected. Copy it by hand'); }
+  setTimeout(() => { $('copy').textContent = L('コピー', 'Copy'); }, 2500);
 });
-try { load(JSON.parse(localStorage.getItem('pick'))); } catch {}
+try { load(JSON.parse(localStorage.getItem('pick'))); const s = localStorage.getItem('lang'); if (s === 'ja' || s === 'en') lang = s; } catch {}
+words();
 window.claude?.hot?.snapshot?.(() => state);
 if (window.claude?.hot?.ready) window.claude.hot.ready(d => { load(d); draw(); });
 draw();

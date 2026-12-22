@@ -1,6 +1,6 @@
 MIT + NO CLAUDE + NO DEEPSEEK + NO OPENAI + NO GOOGLE + NO XAI
 + NO MICROSOFT + NO META + RESTRICTED COUNTRIES License
-Version 1.6
+Version 1.7
 
 Copyright (c) 2026 afwada555-web
 
@@ -237,6 +237,8 @@ is in a Restricted Country or it is controlled under paragraph (h) of
 board. For a sole proprietor this business test replaces paragraph (b)
 of "Restricted Organization" and does not require a Restricted List entry.
 A trade name, mailing address or residence alone is insufficient.
+This license treats a sole proprietorship as an organization with one member.
+That member's private life is outside the organization.
 
 An independent sole proprietor acting as an Authorized Intermediary is
 covered for that assignment wherever performed. Neither business status
@@ -357,7 +359,7 @@ Any version of the Covered Materials that the copyright holder previously
 distributed under the MIT License remains available under the MIT License.
 This license applies only to versions distributed with this license notice.
 It does not amend or revoke grants previously made under versions 1.0, 1.1, 1.2,
-1.3, 1.4 or 1.5.
+1.3, 1.4, 1.5 or 1.6.
 
 ===============================================================================
 8. Termination
@@ -379,6 +381,14 @@ EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES
 OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE COVERED MATERIALS OR THE USE
 OR OTHER DEALINGS IN THE COVERED MATERIALS.
+
+===============================================================================
+10. Language
+===============================================================================
+
+The English text of this license is the only authoritative text. Any
+translation is provided for reference only. If a translation differs from the
+English text, the English text prevails.
 
 ===============================================================================
 Appendix A. Named Developers

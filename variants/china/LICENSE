@@ -1,8 +1,6 @@
 MIT + NO DEEPSEEK + NO CHINESE AI DEVELOPERS + NO RESTRICTED ORGANIZATIONS OF
 CHINA License
-Based on version 1.6 of the no-license text. Selected exclusions only.
-The sole proprietorship test in Sections 1 and 2 is modified, and Section 10
-is added.
+Based on version 1.7 of the no-license text. Selected exclusions only.
 
 Copyright (c) 2026 afwada555-web
 
@@ -70,8 +68,8 @@ to time, including any successor list:
       business capacity; and
   (h) any entity controlled, alone or jointly, by one or more entities
       in (a) through (e), (g) or this paragraph (h), wherever located.
-      Start with (a) through (e) and the listed sole proprietorship
-      test in Section 2(i). Apply (g) and (h) at each successive tier until
+      Start with (a) through (e) and the principal-place-of-business
+      test in Section 2. Apply (g) and (h) at each successive tier until
       no new entities qualify. A circular chain alone cannot establish
       exclusion. An intermediary's role alone is not a control link.
 
@@ -187,15 +185,14 @@ Religion, religious practice, dress, language or membership of a religious
 community alone never excludes a natural person or an organization.
 
 For paragraph (g) of "Excluded Entity", a sole proprietorship is covered
-in its business capacity if and only if:
-  (i)  its principal place of business is in a Restricted Country and the
-       business, or its proprietor, appears on a Restricted List; or
-  (ii) it is controlled under paragraph (h) of "Excluded Entity".
-Apply the management test even without shares or a board. For a sole
-proprietor this business test replaces paragraph (b) of "Restricted
-Organization" and, like that paragraph, requires both the country connection
-and a Restricted List entry under (i).
+in its business capacity if and only if its principal place of business
+is in a Restricted Country or it is controlled under paragraph (h) of
+"Excluded Entity". Apply the management test even without shares or a
+board. For a sole proprietor this business test replaces paragraph (b)
+of "Restricted Organization" and does not require a Restricted List entry.
 A trade name, mailing address or residence alone is insufficient.
+This license treats a sole proprietorship as an organization with one member.
+That member's private life is outside the organization.
 
 An independent sole proprietor acting as an Authorized Intermediary is
 covered for that assignment wherever performed. Neither business status
