@@ -7,6 +7,12 @@
 半導体に NO。AI に NO。車にも NO。<br>
 ニュースが NO ばかり言うので、ライセンスにも言わせてみました。
 
+ソースコードにも国境が必要でした。
+
+ついでに、ボット対策にライセンスを作りました。<br>
+ボットは、ライセンスを読みません。<br>
+読むとしたら、学習のためです。
+
 元ネタは、[MIT + NO CLAUDE License](https://github.com/the-shop/mitnc) です。<br>
 NO がひとつでは、足りませんでした。
 
@@ -26,7 +32,35 @@ MIT に NO をひとつ足すと、語呂がいい。もうひとつ足すと、
 
 実際に機能するかは、不明です。
 
-*Made for the sound of it. The terms were written, in earnest, by Claude and ChatGPT. Both are shut out. Whether it works is unknown.*
+### In English
+
+NO to chips. NO to AI. NO to cars, too.<br>
+The news kept saying NO, so we let a license say it.
+
+Source code needed borders, too.
+
+While we were at it, we wrote a license to keep the bots out.<br>
+Bots do not read licenses.<br>
+If they ever do, it is for training.
+
+It started with the [MIT + NO CLAUDE License](https://github.com/the-shop/mitnc).<br>
+One NO was not enough.
+
+Add one NO to MIT and it sounds good. Add another and it sounds better.<br>
+We could not stop, and ended up here:
+
+> **MIT + NO CLAUDE + NO DEEPSEEK + NO OPENAI + NO GOOGLE + NO XAI + NO MICROSOFT + NO META + RESTRICTED COUNTRIES License**
+
+The repository is called **no-license**. There is a license in it.<br>
+It was first called `no-lisence`. The spelling was a NO.
+
+It is also known as the **Clopen License**. closed + open = clopen.<br>
+Open and closed at the same time. It sounds like a joke, but it is a real term in mathematics.
+
+Made for the sound of it. The terms were written, in earnest, by Claude and ChatGPT.<br>
+Both are shut out.
+
+Whether it works is unknown.
 
 ## 見ていたニュース
 
