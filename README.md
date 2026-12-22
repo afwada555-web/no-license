@@ -18,11 +18,15 @@
 
 ## 実際に機能するかは不明です
 
+**これは抗議の作品で、あなたの作品を守る道具ではありません。** 効くことを期待して使わないでください。
+
 - **法的な効力**：有効かどうか、裁判で通用するかどうかは分かりません。弁護士の確認は受けていません。条文は Claude と ChatGPT に書かせたものです。
 - **技術的な効果**：ライセンスの文章だけでは、読まれること、コピーされること、AI の学習に使われることを止められません。クローラー対策も、名前や住所を偽る相手には効かないことがあります。
-- **使うとき**：大事なものに使う前に、専門家に相談してください。これは法律上の助言ではありません。
+- **失うもの**：付けると、オープンソースではなくなります。使ってくれる人や手伝ってくれる人が減ったり、会社やパッケージの配布元に断られたりすることがあります。
+- **責任とサポート**：使うかどうかは、自分の判断と責任で決めてください。使った結果について、作者は責任を負いません。守られなかったときの対応や、個別の相談もできません。
+- **本当に守りたいもの**：公開しないか、ログインが必要な場所に置いてください。ライセンスで守りたいなら、先に弁護士に相談してください。これは法律上の助言ではありません。
 
-**It is unknown whether this license actually works.** Its legal validity and enforceability are untested, no lawyer has reviewed it, and its terms were drafted with Claude and ChatGPT. The text alone cannot stop anyone from reading, copying or training on a work. This is not legal advice.
+**It is unknown whether this license actually works.** Its legal validity and enforceability are untested, no lawyer has reviewed it, and its terms were drafted with Claude and ChatGPT. The text alone cannot stop anyone from reading, copying or training on a work. **This is a protest piece, not a tool to protect your work. Do not rely on it.** Using it means your project is no longer open source, which may cost you users and contributors. You use it at your own risk: the author accepts no liability for the results and offers no support or enforcement help. If something must stay protected, keep it private or ask a lawyer first. This is not legal advice.
 
 ## License 1.6
 
