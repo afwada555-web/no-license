@@ -33,6 +33,8 @@ export const ITEMS = [
       Portugal, Romania, Slovakia, Slovenia, Spain and Sweden, together with the institutions, bodies and agencies of the Union`},
   {id: 'uk', group: 'region', title: 'NO UNITED KINGDOM', ja: 'イギリス', sub: '', where: 'the United Kingdom of Great Britain and Northern Ireland'},
   {id: 'il', group: 'region', title: 'NO ISRAEL', ja: 'イスラエル', sub: '', where: 'the State of Israel'},
+  {id: 'jp', group: 'region', title: 'NO JAPAN', ja: '日本', sub: '', where: 'Japan'},
+  {id: 'kr', group: 'region', title: 'NO SOUTH KOREA', ja: '韓国', sub: '', where: 'the Republic of Korea'},
   {id: 'in', group: 'region', title: 'NO INDIA', ja: 'インド', sub: '', where: 'the Republic of India'},
   {id: 'sea', group: 'region', title: 'NO SOUTHEAST ASIA', ja: '東南アジア', sub: '11か国',
     where: `Southeast Asia, meaning Brunei Darussalam, Cambodia, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar,

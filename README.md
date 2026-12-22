@@ -6,7 +6,7 @@
 
 名前は MIT で始まりますが、オープンソースではありません。
 
-特定の国の人や文化を批判するものではありません。断る相手は組織だけです。
+特定の国の人や文化を批判するものではありません。国籍や民族、宗教を理由に人を断ることもありません。
 
 別名は **Clopen License**（開いていて、同時に閉じている）。語呂とノリで作りました。見ていたニュースは [MOTIVATION.md](MOTIVATION.md) にあります。
 
@@ -92,9 +92,9 @@ What this cannot stop: operators that route requests through many ordinary home 
 全部入りの LICENSE から、選んだ除外だけを入れたライセンスを作れます。
 
 - **画面で選ぶ**　[docs/index.html](docs/index.html) をダウンロードしてブラウザで開き、札を選んでコピーします。
-- **コマンドで選ぶ**　`node tool/pick-license.mjs --pick openai,google --holder "名前" --year 2026`。選べる項目は `--list` で表示します（AI企業8、組織7、国・地域11）。結果は `out/picked/` に LICENSE と robots.txt として出ます。
+- **コマンドで選ぶ**　`node tool/pick-license.mjs --pick openai,google --holder "名前" --year 2026`。選べる項目は `--list` で表示します（AI企業8、組織7、国・地域13）。結果は `out/picked/` に LICENSE と robots.txt として出ます。
 
-アメリカや東南アジアのような国・地域は、政府だけでなく、そこにある会社や大学もまとめて断ります。中国、北朝鮮、イラン、ロシアは、政府と制裁対象の組織だけです。地域の条文は本体の LICENSE にはなく、この道具だけが作ります。
+アメリカや日本のような国・地域は、政府だけでなく、そこにある会社や大学もまとめて断ります。中国、北朝鮮、イラン、ロシアは、政府と制裁対象の組織だけです。地域の条文は本体の LICENSE にはなく、この道具だけが作ります。
 
 1つも選ばなければ（`--pick none`）、普通の MIT License になります。
 
